@@ -4,6 +4,7 @@ import os
 from _content import *
 from _content2 import *
 from _content3 import *
+from _content4 import *
 BT = chr(96)
 def T(head, rows):
     s = "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n"
@@ -34,6 +35,10 @@ def write(ROOT, RANKED, t2, jl, sh, total):
             "### 首轮失败与修复\n", "- ical.js 读回自写 vCard 的 FN 带着反斜杠：单值字段不该转义分号，改成只在 N 里转义。\n- 导出页底部小字对比度 4.32 < 4.5，axe 报 serious；改深色后为 0。\n"]
     L += ["### 交付流程三分支\n", T(["分支", "流程"], BRANCH), "### 最值得移植的机制\n", PORT + "\n", "### 没有纳入\n", T(["仓库", "原因"], EXCLUDED),
           "## 04 第一性原理 7 问\n"] + ["%d. **%s** %s" % (i, q, a) for i, (q, a) in enumerate(PRINCIPLES, 1)] + ["", ACTION + "\n",
+          "## 05 全球坐标：同类产品与设计参考\n", BENCH_NOTE + "\n",
+          "### A 全球同类产品\n", T(["产品", "类别", "关键读数", "对我们的意义", "数据说明"], [(p[0], p[1], p[2], p[4], p[3]) for p in PRODUCTS]),
+          "### B 设计规范与组件参考\n", T(["参考", "类型", "借了什么", "链接"], [(d[0], d[1], d[2], d[3]) for d in DESIGN_REFS]), "还参考：" + "、".join(MORE_REFS) + "\n",
+          "### C 这次包装的规则\n", T(["#", "维度", "规则"], [(a, b, c) for a, b, c in PACK_RULES]), "动效 token：\n", T(["时长", "用在哪", "缓动"], MOTION_ROWS),
           "## 06 规模放大 100 倍（只分析，不改代码）\n", T(["放大什么", "先坏在哪", "以后怎么改"], SCALE),
           "## 07 20 项风险，对照 HMI 求职主线\n", T(["#", "风险", "后果", "对 HMI 主线", "处理"], [(i, r[0], r[1], HMI_LINK[i - 1], r[2]) for i, r in enumerate(RISKS20, 1)]),
           "## 08 20 个思维模型\n", T(["#", "模型", "怎么用"], [(i, a, b) for i, (a, b) in enumerate(MODELS, 1)]), "补充模型：\n", T(["模型", "怎么用"], EXTRA_MODELS),

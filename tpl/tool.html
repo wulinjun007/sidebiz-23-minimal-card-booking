@@ -1,50 +1,105 @@
-<p class="note">默认填的是虚构人设「林知夏」。改左边的表，右边实时更新。所有内容只在你这个浏览器标签里，不上传、不保存。</p>
 <div class="tool">
-<form id="kit" class="kit" autocomplete="off" onsubmit="return false">
-<fieldset><legend>版式与油墨</legend>
-<div class="seg" role="radiogroup" aria-label="版式"><label><input type="radio" name="layout" value="centered" checked> 居中名片</label><label><input type="radio" name="layout" value="split"> 左右分栏</label><label><input type="radio" name="layout" value="ledger"> 账簿清单</label></div>
-<div class="seg" role="radiogroup" aria-label="油墨颜色"><label><input type="radio" name="ink" value="olive" checked> 橄榄绿</label><label><input type="radio" name="ink" value="black"> 墨黑</label><label><input type="radio" name="ink" value="brick"> 砖红</label></div>
+<form id="kit" class="kit" autocomplete="off" onsubmit="return false" aria-label="名片生成器表单">
+<fieldset class="panel">
+<legend><span class="step">01</span><span class="legend-title">版式与油墨</span><span class="legend-hint">3 套版式 · 3 种油墨</span></legend>
+<div class="seg-row">
+<div class="field">
+<span class="field-label" id="lbl-layout">版式</span>
+<div class="seg" role="radiogroup" aria-labelledby="lbl-layout">
+<label><input type="radio" name="layout" value="centered" checked><span>居中名片</span></label>
+<label><input type="radio" name="layout" value="split"><span>左右分栏</span></label>
+<label><input type="radio" name="layout" value="ledger"><span>账簿清单</span></label>
+</div>
+</div>
+<div class="field">
+<span class="field-label" id="lbl-ink">油墨</span>
+<div class="seg" role="radiogroup" aria-labelledby="lbl-ink">
+<label><input type="radio" name="ink" value="olive" checked><span><i class="ink-dot olive" aria-hidden="true"></i>橄榄绿</span></label>
+<label><input type="radio" name="ink" value="black"><span><i class="ink-dot black" aria-hidden="true"></i>墨黑</span></label>
+<label><input type="radio" name="ink" value="brick"><span><i class="ink-dot brick" aria-hidden="true"></i>砖红</span></label>
+</div>
+</div>
+</div>
 </fieldset>
-<fieldset><legend>介绍</legend>
-<label for="k-name">名字</label><input id="k-name" name="name">
-<label for="k-title">头衔</label><input id="k-title" name="title">
-<label for="k-tagline">一句话结果（你帮客户解决什么）</label><textarea id="k-tagline" name="tagline" rows="2"></textarea>
-<label for="k-city">城市或「线上」（不要写详细地址）</label><input id="k-city" name="city">
+<fieldset class="panel">
+<legend><span class="step">02</span><span class="legend-title">介绍</span><span class="legend-hint">访客 10 秒内看懂你</span></legend>
+<div class="grid-2">
+<div class="field"><label for="k-name">名字</label><input id="k-name" name="name"></div>
+<div class="field"><label for="k-title">头衔</label><input id="k-title" name="title"></div>
+</div>
+<div class="field"><label for="k-tagline">一句话结果（你帮客户解决什么）</label><textarea id="k-tagline" name="tagline" rows="2"></textarea></div>
+<div class="field"><label for="k-city">城市或「线上」（不要写详细地址）</label><input id="k-city" name="city"></div>
 </fieldset>
-<fieldset><legend>服务与报价（最多 3 项）</legend><div id="k-svcs"></div></fieldset>
-<fieldset><legend>案例（最多 2 条，一句话结果）</legend><div id="k-cases"></div></fieldset>
-<fieldset><legend>预约</legend>
-<div class="seg" role="radiogroup" aria-label="预约方式"><label><input type="radio" name="bmode" value="mailto" checked> 邮件预约</label><label><input type="radio" name="bmode" value="link"> 外部预约链接</label><label><input type="radio" name="bmode" value="form"> 表单示例</label></div>
-<label for="k-bemail">接收预约的邮箱</label><input id="k-bemail" name="bemail" type="email">
-<label for="k-burl">外部预约链接（你自己的预约页，https:// 开头）</label><input id="k-burl" name="burl" type="url">
-<label for="k-slots">常用时段，用顿号或逗号分开（上海时间）</label><input id="k-slots" name="slots">
-<label for="k-bnote">预约说明</label><input id="k-bnote" name="bnote">
+<fieldset class="panel">
+<legend><span class="step">03</span><span class="legend-title">服务与报价</span><span class="legend-hint">最多 3 项 · 名称 / 价格 / 时长 / 一句话</span></legend>
+<div id="k-svcs"></div>
 </fieldset>
-<fieldset><legend>联系方式（电话、微信默认不公开）</legend>
-<label for="k-email">邮箱</label><input id="k-email" name="email" type="email">
-<label for="k-site">网站</label><input id="k-site" name="site" type="url">
-<label for="k-phone">电话</label><input id="k-phone" name="phone" inputmode="tel">
-<label class="chk"><input type="checkbox" id="k-showphone" name="showPhone"> 在页面公开电话</label>
-<label for="k-wechat">微信号</label><input id="k-wechat" name="wechat">
-<label class="chk"><input type="checkbox" id="k-showwechat" name="showWechat"> 在页面公开微信号</label>
+<fieldset class="panel">
+<legend><span class="step">04</span><span class="legend-title">案例</span><span class="legend-hint">最多 2 条 · 只留一句话结果</span></legend>
+<div id="k-cases"></div>
 </fieldset>
-<fieldset><legend>二维码与发布</legend>
-<label for="k-pageurl">发布后的网址（二维码里放这个）</label><input id="k-pageurl" name="pageUrl" type="url">
-<label class="chk"><input type="checkbox" id="k-noindex" name="noindex" checked> 不让搜索引擎收录（noindex）</label>
-<label class="chk"><input type="checkbox" id="k-sample" name="isSample" checked> 页面底部标「示例数据」</label>
+<fieldset class="panel">
+<legend><span class="step">05</span><span class="legend-title">预约</span><span class="legend-hint">只做发起，不接支付</span></legend>
+<div class="field">
+<span class="field-label" id="lbl-bmode">预约方式</span>
+<div class="seg" role="radiogroup" aria-labelledby="lbl-bmode">
+<label><input type="radio" name="bmode" value="mailto" checked><span>邮件预约</span></label>
+<label><input type="radio" name="bmode" value="link"><span>外部预约链接</span></label>
+<label><input type="radio" name="bmode" value="form"><span>表单示例</span></label>
+</div>
+</div>
+<div class="grid-2">
+<div class="field"><label for="k-bemail">接收预约的邮箱</label><input id="k-bemail" name="bemail" type="email"></div>
+<div class="field"><label for="k-burl">外部预约链接（你自己的预约页，https:// 开头）</label><input id="k-burl" name="burl" type="url"></div>
+</div>
+<div class="grid-2">
+<div class="field"><label for="k-slots">常用时段，用顿号或逗号分开（上海时间）</label><input id="k-slots" name="slots"></div>
+<div class="field"><label for="k-bnote">预约说明</label><input id="k-bnote" name="bnote"></div>
+</div>
+</fieldset>
+<fieldset class="panel">
+<legend><span class="step">06</span><span class="legend-title">联系方式</span><span class="legend-hint">电话、微信默认不公开</span></legend>
+<div class="grid-2">
+<div class="field"><label for="k-email">邮箱</label><input id="k-email" name="email" type="email"></div>
+<div class="field"><label for="k-site">网站</label><input id="k-site" name="site" type="url"></div>
+<div class="field"><label for="k-phone">电话</label><input id="k-phone" name="phone" inputmode="tel"></div>
+<div class="field"><label for="k-wechat">微信号</label><input id="k-wechat" name="wechat"></div>
+</div>
+<div class="switch-row">
+<label class="switch"><input type="checkbox" id="k-showphone" name="showPhone"><span>在页面公开电话</span></label>
+<label class="switch"><input type="checkbox" id="k-showwechat" name="showWechat"><span>在页面公开微信号</span></label>
+</div>
+</fieldset>
+<fieldset class="panel">
+<legend><span class="step">07</span><span class="legend-title">二维码与发布</span><span class="legend-hint">二维码只放网址</span></legend>
+<div class="field"><label for="k-pageurl">发布后的网址（二维码里放这个）</label><input id="k-pageurl" name="pageUrl" type="url"></div>
+<div class="switch-row">
+<label class="switch"><input type="checkbox" id="k-noindex" name="noindex" checked><span>不让搜索引擎收录（noindex）</span></label>
+<label class="switch"><input type="checkbox" id="k-sample" name="isSample" checked><span>页面底部标「示例数据」</span></label>
+</div>
 </fieldset>
 </form>
 <div class="out">
-<div class="checks" aria-live="polite"><h3>检查</h3><ul id="k-lint"></ul></div>
+<div class="preview-shell">
+<div class="preview-bar">
+<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="preview-title">实时预览</span>
+<span class="preview-meta" id="k-preview-label">居中名片 · 橄榄绿</span>
+</div>
 <div class="frame"><iframe id="k-preview" title="名片页实时预览" sandbox="allow-popups allow-downloads"></iframe></div>
+</div>
+<div class="checks" aria-live="polite">
+<div class="checks-head"><h3>检查</h3><span class="checks-hint" id="k-lint-count"></span></div>
+<ul id="k-lint"></ul>
+</div>
 <div class="btns">
-<button type="button" id="k-dl-html">下载 HTML</button>
-<button type="button" id="k-dl-vcf">下载 vCard</button>
-<button type="button" id="k-dl-qr">下载二维码 SVG</button>
-<button type="button" id="k-copy-mail">复制邮件预约链接</button>
-<button type="button" id="k-reset" class="ghost">恢复示例</button>
+<button type="button" id="k-dl-html" class="btn primary sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>下载 HTML</button>
+<button type="button" id="k-dl-vcf" class="btn ghost sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="11" r="1.6"/><path d="M6 15.5c.7-1.1 3.3-1.1 4 0M14 10h4M14 14h3"/></svg>下载 vCard</button>
+<button type="button" id="k-dl-qr" class="btn ghost sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20v.01M17 20h4M20 17v4"/></svg>下载二维码 SVG</button>
+<button type="button" id="k-copy-mail" class="btn ghost sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>复制邮件预约链接</button>
+<button type="button" id="k-reset" class="btn text sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5"/></svg>恢复示例</button>
 </div>
 <p id="k-status" class="status" role="status"></p>
-<div class="qrbox"><div id="k-qr"></div><p class="meta">二维码内容：<span id="k-qrtext"></span></p></div>
+<div class="qrbox"><div id="k-qr"></div><div><p class="meta-label">二维码内容</p><p class="meta" id="k-qrtext"></p></div></div>
 </div>
 </div>

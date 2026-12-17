@@ -1,69 +1,818 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>方向 23｜极简个人名片 / 服务预约页模板</title><meta name="description" content="一页式个人名片与服务预约页生成器：3 套版式，导出单文件 HTML、vCard、二维码。"><link rel="stylesheet" href="styles.css"></head><body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方向 23｜极简个人名片 / 服务预约页模板</title>
+<meta name="description" content="一页式个人名片与服务预约页生成器：3 套版式，导出单文件 HTML、vCard、二维码。Apple Keynote 风格深色包装。">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="方向 23｜极简个人名片 / 服务预约页模板">
+<meta property="og:description" content="一页式个人名片与服务预约页生成器：3 套版式，导出单文件 HTML、vCard、二维码。">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.className='js';</script>
+</head>
+<body>
 <a class="skip" href="#tool">跳到生成器</a>
-<header class="mast"><div class="crop"></div><p class="kicker">副业方向 23 · 凸版印刷样张 · 2026-12-17（上海时间）</p><h1>一页名片，<br>写清楚做什么、多少钱、怎么约</h1><p class="lede">给独立顾问、老师、设计师、摄影师用的一页式主页：介绍、案例、服务与报价、预约入口、联系方式。下面的生成器填表、选版式后，导出一个不依赖任何外部文件的 HTML，再附一张 vCard 和一个二维码。预约只生成邮件链接、外部链接或表单示例，不接任何付费服务。</p>
-<figure class="himg"><img id="heroImg" alt="示意图：棉浆纸上的凸版名片（AI 生成）" width="900" height="506"><figcaption>示意图（AI 生成）</figcaption></figure></header>
-<nav class="toc" aria-label="目录"><a href='#tool'>生成器</a><a href='#brief'>①–⑤</a><a href='#salary'>四档</a><a href='#github'>仓库</a><a href='#principles'>七问</a><a href='#scale'>放大</a><a href='#risks'>风险</a><a href='#models'>模型</a><a href='#rounds'>五轮</a><a href='#verify'>验证</a></nav><main>
-<section id="tool"><p class="no">No. 00</p><h2>生成器：填表、预览、导出</h2><p class="note">默认填的是虚构人设「林知夏」。改左边的表，右边实时更新。所有内容只在你这个浏览器标签里，不上传、不保存。</p>
+<div class="progress" aria-hidden="true"><i id="scrollbar"></i></div>
+<header class="topbar" id="top">
+<nav class="nav" aria-label="目录">
+<a class="brand" href="#top" aria-label="方向 23 一页名片"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">方向 23</span><span class="brand-sub">一页名片</span></a>
+<div class="nav-links toc" id="navLinks"><a href="#tool" data-nav="tool">生成器</a><a href="#brief" data-nav="brief">需求</a><a href="#salary" data-nav="salary">四档</a><a href="#github" data-nav="github">仓库</a><a href="#principles" data-nav="principles">七问</a><a href="#benchmark" data-nav="benchmark">全球</a><a href="#scale" data-nav="scale">放大</a><a href="#risks" data-nav="risks">风险</a><a href="#models" data-nav="models">模型</a><a href="#rounds" data-nav="rounds">五轮</a><a href="#verify" data-nav="verify">验证</a></div>
+<a class="nav-cta" href="#tool">立即生成</a>
+</nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-glow" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow"><span class="live-dot" aria-hidden="true"></span><span>副业方向 23 · 凸版印刷样张 · 2026-12-17（上海时间）</span></p>
+<h1 id="hero-title">一页名片，<br><span class="grad">写清楚做什么、</span><br><span class="grad">多少钱、怎么约</span></h1>
+<p class="lede">给独立顾问、老师、设计师、摄影师用的一页式主页：介绍、案例、服务与报价、预约入口、联系方式。下面的生成器填表、选版式后，导出一个不依赖任何外部文件的 HTML，再附一张 vCard 和一个二维码。预约只生成邮件链接、外部链接或表单示例，不接任何付费服务。</p>
+<div class="cta-row">
+<a class="btn primary" href="#tool">打开生成器 <svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a>
+<a class="btn ghost" href="#brief">看完整拆解</a>
+<a class="link-quiet" href="https://github.com/wulinjun007/sidebiz-23-minimal-card-booking" target="_blank" rel="noopener">GitHub 仓库 <svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a>
+</div>
+<ul class="hero-facts" aria-label="交付物特征"><li>单文件 HTML</li><li>零外部请求</li><li>无统计脚本</li></ul>
+</div>
+<div class="hero-bento" aria-label="产品示意">
+<figure class="bento-tile phone-tile">
+<div class="phone"><div class="phone-island" aria-hidden="true"></div><iframe id="heroPreview" title="示例名片实时渲染（虚构人设 林知夏）" sandbox="allow-popups"></iframe></div>
+<figcaption class="tile-cap"><span class="live-dot" aria-hidden="true"></span>实时渲染 · 示例人设「林知夏」</figcaption>
+</figure>
+<div class="hero-side">
+<div class="bento-tile stat-tile"><p class="stat-num">10.7<span>KB</span></p><p class="stat-label">导出单文件 HTML，约 10.7–10.8 KB</p></div>
+<figure class="bento-tile ai-tile"><img id="heroImg" alt="示意图：棉浆纸上的凸版名片（AI 生成）" width="900" height="506"><figcaption class="tile-cap">AI 生成 · 氛围示意，非真实页面</figcaption></figure>
+<div class="bento-tile stat-tile"><p class="stat-num">0<span>外部请求</span></p><p class="stat-label">字体、样式、二维码、vCard 全部内联</p></div>
+</div>
+</div>
+<div class="hero-metrics">
+<div><strong>3</strong><span>套版式 · 3 种油墨</span></div>
+<div><strong>29/29</strong><span>核心单测通过</span></div>
+<div><strong>0</strong><span>axe critical / serious</span></div>
+<div><strong>0 px</strong><span>375px 横向溢出</span></div>
+</div>
+</div>
+</section>
+<section id="tool" class="section" aria-labelledby="h-tool"><div class="wrap">
+<header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 00</span><span class="eyebrow-sep" aria-hidden="true"></span><span>GENERATOR</span></p><h2 id="h-tool">生成器：填表、预览、导出</h2><p class="sec-sub">默认填的是虚构人设「林知夏」。改左边的表，右边实时更新。所有内容只在你这个浏览器标签里，不上传、不保存。</p></header>
 <div class="tool">
-<form id="kit" class="kit" autocomplete="off" onsubmit="return false">
-<fieldset><legend>版式与油墨</legend>
-<div class="seg" role="radiogroup" aria-label="版式"><label><input type="radio" name="layout" value="centered" checked> 居中名片</label><label><input type="radio" name="layout" value="split"> 左右分栏</label><label><input type="radio" name="layout" value="ledger"> 账簿清单</label></div>
-<div class="seg" role="radiogroup" aria-label="油墨颜色"><label><input type="radio" name="ink" value="olive" checked> 橄榄绿</label><label><input type="radio" name="ink" value="black"> 墨黑</label><label><input type="radio" name="ink" value="brick"> 砖红</label></div>
+<form id="kit" class="kit" autocomplete="off" onsubmit="return false" aria-label="名片生成器表单">
+<fieldset class="panel">
+<legend><span class="step">01</span><span class="legend-title">版式与油墨</span><span class="legend-hint">3 套版式 · 3 种油墨</span></legend>
+<div class="seg-row">
+<div class="field">
+<span class="field-label" id="lbl-layout">版式</span>
+<div class="seg" role="radiogroup" aria-labelledby="lbl-layout">
+<label><input type="radio" name="layout" value="centered" checked><span>居中名片</span></label>
+<label><input type="radio" name="layout" value="split"><span>左右分栏</span></label>
+<label><input type="radio" name="layout" value="ledger"><span>账簿清单</span></label>
+</div>
+</div>
+<div class="field">
+<span class="field-label" id="lbl-ink">油墨</span>
+<div class="seg" role="radiogroup" aria-labelledby="lbl-ink">
+<label><input type="radio" name="ink" value="olive" checked><span><i class="ink-dot olive" aria-hidden="true"></i>橄榄绿</span></label>
+<label><input type="radio" name="ink" value="black"><span><i class="ink-dot black" aria-hidden="true"></i>墨黑</span></label>
+<label><input type="radio" name="ink" value="brick"><span><i class="ink-dot brick" aria-hidden="true"></i>砖红</span></label>
+</div>
+</div>
+</div>
 </fieldset>
-<fieldset><legend>介绍</legend>
-<label for="k-name">名字</label><input id="k-name" name="name">
-<label for="k-title">头衔</label><input id="k-title" name="title">
-<label for="k-tagline">一句话结果（你帮客户解决什么）</label><textarea id="k-tagline" name="tagline" rows="2"></textarea>
-<label for="k-city">城市或「线上」（不要写详细地址）</label><input id="k-city" name="city">
+<fieldset class="panel">
+<legend><span class="step">02</span><span class="legend-title">介绍</span><span class="legend-hint">访客 10 秒内看懂你</span></legend>
+<div class="grid-2">
+<div class="field"><label for="k-name">名字</label><input id="k-name" name="name"></div>
+<div class="field"><label for="k-title">头衔</label><input id="k-title" name="title"></div>
+</div>
+<div class="field"><label for="k-tagline">一句话结果（你帮客户解决什么）</label><textarea id="k-tagline" name="tagline" rows="2"></textarea></div>
+<div class="field"><label for="k-city">城市或「线上」（不要写详细地址）</label><input id="k-city" name="city"></div>
 </fieldset>
-<fieldset><legend>服务与报价（最多 3 项）</legend><div id="k-svcs"></div></fieldset>
-<fieldset><legend>案例（最多 2 条，一句话结果）</legend><div id="k-cases"></div></fieldset>
-<fieldset><legend>预约</legend>
-<div class="seg" role="radiogroup" aria-label="预约方式"><label><input type="radio" name="bmode" value="mailto" checked> 邮件预约</label><label><input type="radio" name="bmode" value="link"> 外部预约链接</label><label><input type="radio" name="bmode" value="form"> 表单示例</label></div>
-<label for="k-bemail">接收预约的邮箱</label><input id="k-bemail" name="bemail" type="email">
-<label for="k-burl">外部预约链接（你自己的预约页，https:// 开头）</label><input id="k-burl" name="burl" type="url">
-<label for="k-slots">常用时段，用顿号或逗号分开（上海时间）</label><input id="k-slots" name="slots">
-<label for="k-bnote">预约说明</label><input id="k-bnote" name="bnote">
+<fieldset class="panel">
+<legend><span class="step">03</span><span class="legend-title">服务与报价</span><span class="legend-hint">最多 3 项 · 名称 / 价格 / 时长 / 一句话</span></legend>
+<div id="k-svcs"></div>
 </fieldset>
-<fieldset><legend>联系方式（电话、微信默认不公开）</legend>
-<label for="k-email">邮箱</label><input id="k-email" name="email" type="email">
-<label for="k-site">网站</label><input id="k-site" name="site" type="url">
-<label for="k-phone">电话</label><input id="k-phone" name="phone" inputmode="tel">
-<label class="chk"><input type="checkbox" id="k-showphone" name="showPhone"> 在页面公开电话</label>
-<label for="k-wechat">微信号</label><input id="k-wechat" name="wechat">
-<label class="chk"><input type="checkbox" id="k-showwechat" name="showWechat"> 在页面公开微信号</label>
+<fieldset class="panel">
+<legend><span class="step">04</span><span class="legend-title">案例</span><span class="legend-hint">最多 2 条 · 只留一句话结果</span></legend>
+<div id="k-cases"></div>
 </fieldset>
-<fieldset><legend>二维码与发布</legend>
-<label for="k-pageurl">发布后的网址（二维码里放这个）</label><input id="k-pageurl" name="pageUrl" type="url">
-<label class="chk"><input type="checkbox" id="k-noindex" name="noindex" checked> 不让搜索引擎收录（noindex）</label>
-<label class="chk"><input type="checkbox" id="k-sample" name="isSample" checked> 页面底部标「示例数据」</label>
+<fieldset class="panel">
+<legend><span class="step">05</span><span class="legend-title">预约</span><span class="legend-hint">只做发起，不接支付</span></legend>
+<div class="field">
+<span class="field-label" id="lbl-bmode">预约方式</span>
+<div class="seg" role="radiogroup" aria-labelledby="lbl-bmode">
+<label><input type="radio" name="bmode" value="mailto" checked><span>邮件预约</span></label>
+<label><input type="radio" name="bmode" value="link"><span>外部预约链接</span></label>
+<label><input type="radio" name="bmode" value="form"><span>表单示例</span></label>
+</div>
+</div>
+<div class="grid-2">
+<div class="field"><label for="k-bemail">接收预约的邮箱</label><input id="k-bemail" name="bemail" type="email"></div>
+<div class="field"><label for="k-burl">外部预约链接（你自己的预约页，https:// 开头）</label><input id="k-burl" name="burl" type="url"></div>
+</div>
+<div class="grid-2">
+<div class="field"><label for="k-slots">常用时段，用顿号或逗号分开（上海时间）</label><input id="k-slots" name="slots"></div>
+<div class="field"><label for="k-bnote">预约说明</label><input id="k-bnote" name="bnote"></div>
+</div>
+</fieldset>
+<fieldset class="panel">
+<legend><span class="step">06</span><span class="legend-title">联系方式</span><span class="legend-hint">电话、微信默认不公开</span></legend>
+<div class="grid-2">
+<div class="field"><label for="k-email">邮箱</label><input id="k-email" name="email" type="email"></div>
+<div class="field"><label for="k-site">网站</label><input id="k-site" name="site" type="url"></div>
+<div class="field"><label for="k-phone">电话</label><input id="k-phone" name="phone" inputmode="tel"></div>
+<div class="field"><label for="k-wechat">微信号</label><input id="k-wechat" name="wechat"></div>
+</div>
+<div class="switch-row">
+<label class="switch"><input type="checkbox" id="k-showphone" name="showPhone"><span>在页面公开电话</span></label>
+<label class="switch"><input type="checkbox" id="k-showwechat" name="showWechat"><span>在页面公开微信号</span></label>
+</div>
+</fieldset>
+<fieldset class="panel">
+<legend><span class="step">07</span><span class="legend-title">二维码与发布</span><span class="legend-hint">二维码只放网址</span></legend>
+<div class="field"><label for="k-pageurl">发布后的网址（二维码里放这个）</label><input id="k-pageurl" name="pageUrl" type="url"></div>
+<div class="switch-row">
+<label class="switch"><input type="checkbox" id="k-noindex" name="noindex" checked><span>不让搜索引擎收录（noindex）</span></label>
+<label class="switch"><input type="checkbox" id="k-sample" name="isSample" checked><span>页面底部标「示例数据」</span></label>
+</div>
 </fieldset>
 </form>
 <div class="out">
-<div class="checks" aria-live="polite"><h3>检查</h3><ul id="k-lint"></ul></div>
+<div class="preview-shell">
+<div class="preview-bar">
+<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="preview-title">实时预览</span>
+<span class="preview-meta" id="k-preview-label">居中名片 · 橄榄绿</span>
+</div>
 <div class="frame"><iframe id="k-preview" title="名片页实时预览" sandbox="allow-popups allow-downloads"></iframe></div>
+</div>
+<div class="checks" aria-live="polite">
+<div class="checks-head"><h3>检查</h3><span class="checks-hint" id="k-lint-count"></span></div>
+<ul id="k-lint"></ul>
+</div>
 <div class="btns">
-<button type="button" id="k-dl-html">下载 HTML</button>
-<button type="button" id="k-dl-vcf">下载 vCard</button>
-<button type="button" id="k-dl-qr">下载二维码 SVG</button>
-<button type="button" id="k-copy-mail">复制邮件预约链接</button>
-<button type="button" id="k-reset" class="ghost">恢复示例</button>
+<button type="button" id="k-dl-html" class="btn primary sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>下载 HTML</button>
+<button type="button" id="k-dl-vcf" class="btn ghost sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="11" r="1.6"/><path d="M6 15.5c.7-1.1 3.3-1.1 4 0M14 10h4M14 14h3"/></svg>下载 vCard</button>
+<button type="button" id="k-dl-qr" class="btn ghost sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20v.01M17 20h4M20 17v4"/></svg>下载二维码 SVG</button>
+<button type="button" id="k-copy-mail" class="btn ghost sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>复制邮件预约链接</button>
+<button type="button" id="k-reset" class="btn text sm"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5"/></svg>恢复示例</button>
 </div>
 <p id="k-status" class="status" role="status"></p>
-<div class="qrbox"><div id="k-qr"></div><p class="meta">二维码内容：<span id="k-qrtext"></span></p></div>
+<div class="qrbox"><div id="k-qr"></div><div><p class="meta-label">二维码内容</p><p class="meta" id="k-qrtext"></p></div></div>
 </div>
+</div>
+
 </div></section>
-<section id="brief"><p class="no">No. 01</p><h2>需求重写与 ①–⑤</h2><p class='lead'><b>结论：</b>值得做 7 天验证，但只能当「低价引流款」：GitHub 上已有 MIT 许可的免费同类（LittleLink，本次核验），单卖模板很难有溢价（推断）。能收钱的是「代部署 + 文案整理」，也就是帮买家把内容填好、发布好。首发人群选咨询师 / 教练。</p><h3>先问 4 个问题</h3><div class='qa'><p class='q'>买家到底缺的是模板，还是「把自己的服务说清楚」？</p><p>多数自由职业者缺的是后者：不知道服务怎么拆、价格怎么写（推断）。所以生成器把「服务名 / 价格 / 时长 / 一句话结果」做成必填结构，版式反而是次要的。</p></div><div class='qa'><p class='q'>买家能不能自己部署？</p><p>未知，这是本方向最大的缺口。7 天验证里单独统计「选代部署的比例」；生成器导出单个 HTML，能拖进任何静态托管，降低自部署门槛。</p></div><div class='qa'><p class='q'>预约要接到什么程度？</p><p>只到「发起」：邮件预约链接、买家自己的外部预约链接、或者一个不提交数据的表单示例。不接支付、不接日历、不存访客数据，售后边界才守得住。</p></div><div class='qa'><p class='q'>和免费的 Linktree 类产品比，凭什么收钱？</p><p>免费产品主要是链接列表；本模板多了「服务与报价」「预约说明」「vCard」三块，且导出后不依赖平台（推断）。但 LittleLink 这类开源项目同样免费，所以收费点放在代部署和文案上。</p></div><h3>重写后的需求</h3><p>为咨询师 / 教练、设计师 / 摄影师、独立老师做一套一页式「名片 + 服务预约」网页模板：3 套版式，一个在线生成器，导出单文件 HTML、vCard 和二维码；预约只做发起，不做支付和数据收集。用 7 天验证两件事：有没有人为它付钱；付钱的人里有多少需要代部署。</p><h3>和 02、03 的分工</h3><div class="tw"><table class=""><thead><tr><th>方向</th><th>做什么</th><th>和 23 的边界</th></tr></thead><tbody><tr><td>02 作品集网页半标品</td><td>面向求职者，展示作品过程，多页，重叙事</td><td>23 只做一页，重点是服务、报价和预约；不放长案例</td></tr><tr><td>03 作品集叙事</td><td>帮人写作品故事和面试讲法</td><td>23 里的「案例」只留一句话结果，长故事链接到 02 / 03 的产出</td></tr><tr><td>本方向 23</td><td>面向接单的自由职业者，卖的是「能被找到、能被预约」</td><td>可以作为 02 的附赠页：作品集 + 一页接单名片</td></tr></tbody></table></div><h3>① 三类客户与付费触发点</h3><div class="tw"><table class=""><thead><tr><th>客户</th><th>要展示什么</th><th>怎么接预约</th><th>付费触发点（推断）</th><th>结论</th></tr></thead><tbody><tr><td>咨询师 / 教练</td><td>资历、方法、1–3 个服务包和价格、适合谁</td><td>邮件或外部预约链接；先沟通再付款</td><td>朋友圈、小红书简介里要放一个「正式」的链接</td><td>首发：服务结构清楚，价格容易写（推断）</td></tr><tr><td>设计师 / 摄影师</td><td>作品缩略、档期、套餐</td><td>表单或私信；常需要看样片</td><td>接单旺季前换主页</td><td>次选：更需要作品集（交给 02），图片版权要买家自负</td></tr><tr><td>独立老师</td><td>课程、试听、时间表</td><td>固定时段 + 报名表</td><td>招生季</td><td>次选：常用平台自带报名，替代多（推断）</td></tr></tbody></table></div><h3>② MVP 与不做清单</h3><div class="tw"><table class=""><thead><tr><th>模块</th><th>内容</th></tr></thead><tbody><tr><td>介绍</td><td>名字、头衔、一句话结果、城市或「线上」</td></tr><tr><td>案例</td><td>最多 2 条，每条一句话结果，可带链接</td></tr><tr><td>服务与报价</td><td>名称 / 价格 / 时长 / 一句话说明，最多 3 项</td></tr><tr><td>预约入口</td><td>三选一：邮件预约（自动带上时段）、外部预约链接、表单示例（不提交）</td></tr><tr><td>联系方式</td><td>默认只放邮箱；电话、微信要手动勾选才会出现，并有提示</td></tr></tbody></table></div><div class="tw"><table class=""><thead><tr><th>版式</th><th>适合谁</th></tr></thead><tbody><tr><td>居中名片</td><td>内容少的人，手机上一屏读完</td></tr><tr><td>左右分栏</td><td>电脑上左边名片、右边服务，适合 3 项服务</td></tr><tr><td>账簿清单</td><td>服务多、价格要对齐的人</td></tr></tbody></table></div><div class="tw"><table class=""><thead><tr><th>部署方式</th><th>说明</th></tr></thead><tbody><tr><td>自己部署</td><td>把导出的 HTML 拖到 GitHub Pages、Cloudflare Pages、Vercel 或 Netlify；附图文步骤</td></tr><tr><td>国内托管</td><td>对象存储静态网站 + 自有域名需要 ICP 备案，费用和流程由买家自己办（未核实具体费用）</td></tr><tr><td>代部署</td><td>卖家用买家提供的内容生成并发布到买家自己的账号，或交付文件</td></tr></tbody></table></div><p><b>不做：</b></p><ul><li>不做支付、订金、分账</li><li>不做账号、后台、数据库</li><li>页面里不收集、不统计访客信息（导出页不带统计脚本；托管平台自己的访问日志不归页面控制）</li><li>不接日历同步</li><li>不做小程序</li><li>不提供人物照片和案例图片；示例全部虚构</li><li>不代买域名、不代办备案</li></ul><h3>③ 定价阶梯（建议值）</h3><div class="tw"><table class=""><thead><tr><th>档位</th><th>价格（建议值）</th><th>包含</th><th>修改与售后边界</th></tr></thead><tbody><tr><td>模板（自助）</td><td>19.9 元</td><td>生成器 + 3 套版式 + 部署图文步骤</td><td>不含修改；7 天内文字答疑</td></tr><tr><td>模板 + 代部署</td><td>99 元</td><td>按买家提供的文字生成并发布，交付链接和文件</td><td>1 次文字替换；托管和域名费用买家承担</td></tr><tr><td>轻定制</td><td>299 元起</td><td>改配色、字体、模块顺序，加 1 个自定义模块</td><td>2 轮修改；超出另报价</td></tr></tbody></table></div><p class='note'>以上都是建议值，没有成交样本支撑。闲鱼可以设置自动发货发送下载说明（推断，需你在平台确认规则）；代部署和轻定制必须人工交付。</p><h3>④ 7 天验证</h3><div class="tw"><table class=""><thead><tr><th>天</th><th>做什么</th><th>完成标准</th></tr></thead><tbody><tr><td>D1</td><td>用本页生成器做 1 套完整演示（虚构人设），发布到 GitHub Pages</td><td>演示链接可打开，手机不溢出</td></tr><tr><td>D2</td><td>再做 2 个虚构人设（摄影师、老师），截 6 张图</td><td>每张图只放虚构信息</td></tr><tr><td>D3</td><td>写闲鱼和小红书上架草稿（标题、正文、价格），只写不发</td><td>草稿交给你确认</td></tr><tr><td>D4</td><td>你本人确认后上架；我不替你发布</td><td>上架由你操作</td></tr><tr><td>D5–D7</td><td>记录咨询数、问的问题、成交数、选代部署的比例</td><td>每天一行记录</td></tr></tbody></table></div><p class='line ok'>成功线（建议值）：7 天内有效咨询 ≥ 10 次，且成交 ≥ 2 单（任意档位）。</p><p class='line stop'>止损线（建议值）：7 天有效咨询 &lt; 3 次，或成交 0 单 → 停止单独上架，把生成器并入 02 作品集网页，当附赠页。</p><h3>⑤ 标题、演示结构、风险</h3><ol><li>一页式个人主页｜咨询师 / 教练接单名片，含报价和预约入口，可代部署</li><li>极简个人名片网页模板｜手机一屏读完，导出单个 HTML，附通讯录名片和二维码</li><li>自由职业者服务预约页｜3 套版式，填表生成，页面不放统计脚本</li></ol><p><b>演示 6 张图：</b></p><ul><li>首图：手机里打开的名片页（虚构人设）</li><li>第 2 张：3 套版式对比</li><li>第 3 张：生成器填表 → 实时预览</li><li>第 4 张：扫码 → 存入通讯录</li><li>第 5 张：价格档位和售后边界</li><li>第 6 张：部署方式（自己部署 / 代部署）</li></ul><div class="tw"><table class=""><thead><tr><th>风险</th><th>怎么处理</th></tr></thead><tbody><tr><td>示例人物与图片</td><td>全部虚构；生成器不提供照片；买家自己上传的图片版权由买家负责</td></tr><tr><td>域名和托管费用</td><td>GitHub Pages 等可免费托管；自有域名、国内备案的费用和时间由买家承担，上架页写清</td></tr><tr><td>访客隐私</td><td>导出页不带统计、不带外链字体、表单示例不提交；默认不公开电话和微信。托管平台可能记录访问日志，上架页要写明</td></tr><tr><td>平台规则</td><td>闲鱼、小红书对虚拟商品、站外链接的规定需要你本人确认（未核实）</td></tr><tr><td>同类免费开源</td><td>LittleLink（MIT）等免费可用，单卖模板要靠代部署和文案（推断）</td></tr><tr><td>买家填真实手机号</td><td>生成器会提示：电话进页面后任何人都能看到</td></tr></tbody></table></div><h3>需要你本人确认</h3><ul><li>首发人群选「咨询师 / 教练」是否同意</li><li>三档价格（建议值）是否接受；代部署是否愿意做</li><li>闲鱼自动发货、站外链接规则需要你在平台确认</li><li>上架、发帖都由你本人操作；草稿我只写不发</li><li>如果以后用你自己的真实信息做演示，请先决定公开哪些联系方式</li></ul><div class='aiimgs'><figure><img id='layoutsImg' alt='示意图：三张不同版式的凸版校样（AI 生成）' width='900' height='675'><figcaption>示意图（AI 生成）：三套版式的氛围图，不是真实页面截图</figcaption></figure><figure><img id='bookingImg' alt='示意图：印着空白时段格子的预约单（AI 生成）' width='900' height='675'><figcaption>示意图（AI 生成）：图中的方块图案是 AI 画的，不是能扫的二维码</figcaption></figure></div></section>
-<section id="salary"><p class="no">No. 02</p><h2>四档年薪的 AI 思维（推断）</h2><div class="tw"><table class=""><thead><tr><th>档位</th><th>怎么看这件事</th><th>评估闭环</th><th>对抗检查</th><th>目标函数</th></tr></thead><tbody><tr><td>30–80w</td><td>把一页名片做到能用：结构清楚、手机不溢出、隐私默认关闭</td><td>每改一次版式，跑 t1 单测 + axe + 375px 宽度检查</td><td>故意填手机号、详细地址、javascript: 链接，看是否被拦下</td><td>目标函数：访客 10 秒内知道「你做什么、多少钱、怎么约」</td></tr><tr><td>100–300w</td><td>把「名片」看成转化漏斗：曝光 → 打开 → 预约 → 成交，每层可观测（推断）</td><td>上架后按天记录咨询、成交、代部署比例，D7 对照成功线 / 止损线</td><td>让一个不懂建站的人照图文自部署，记录卡在哪一步</td><td>目标函数：每小时人工投入带来的成交额（代部署才是主要收入，推断）</td></tr><tr><td>500w–千万</td><td>把模板变成渠道：同一个生成器，换行业词表就是新的 SKU（推断）</td><td>每个行业 SKU 独立看 7 天数据，低于止损线就下架</td><td>检查同质化：免费开源同类出现后，自己的差异还剩什么</td><td>目标函数：可复用资产数 × 每个资产的长期转化，减去维护成本</td></tr><tr><td>上亿</td><td>不卖模板，卖「自由职业者的经营入口」：主页、预约、收款、复购的完整链路（推断）</td><td>需要真实交易数据和合规团队，个人阶段不可验证</td><td>支付、隐私、平台依赖三个方向做红队：任何一个出事是否会拖垮整体</td><td>目标函数：服务方的留存和交易额；本方向只是其中最便宜的入口（推断）</td></tr></tbody></table></div><p>放到 HMI 求职上：这件事练的是「一屏内信息层级 + 隐私默认值 + 可访问性检查」，和座舱卡片设计是同一套功夫（推断）。面试里可以讲：怎么用 axe 和 375px 检查做回归，怎么让危险选项（公开电话）默认关闭并提示后果。</p></section>
-<section id="github"><p class="no">No. 03</p><h2>GitHub 上的 20 个仓库</h2><p>评分规则：业务适配 40 / 本地远程协同 30 / 运行追踪恢复 20 / 维护许可 10。分数是按规则打的主观分（推断）；许可、最新提交、star 都是 2026-12-17 通过 GitHub API 读取，时间换算为上海时间。</p><figure class='wide'><img src='media/scores.svg' alt='20 个仓库总分排序条形图' width='760' height='520'><figcaption>总分排序（四段颜色依次为四项分数）</figcaption></figure><h3>Top 3 实测</h3><div class="tw"><table class=""><thead><tr><th>仓库</th><th>实测做了什么</th><th>结果</th><th>结论</th></tr></thead><tbody><tr><td>sethcottle/littlelink @3c9162c</td><td>本机克隆，Chromium 375px 打开，跑 axe，和本工具导出的 3 套版式对照</td><td>LittleLink：axe serious 17（颜色对比度），溢出 0 px，约 487 KB；本工具导出页：serious 0，溢出 0，约 10.7 KB</td><td>实测通过；学它的单文件思路，不学它的品牌配色</td></tr><tr><td>kazuhikoarase/qrcode-generator 2.0.4</td><td>6 种长度（44–1504 字节）生成后用 jsQR 解码</td><td>全部一致；1504 字节到版本 32；2400 字节报错「code length overflow. (19220&gt;18672)」</td><td>实测通过；二维码默认只放网址</td></tr><tr><td>enesser/vCards-js 2.11.1</td><td>同一份数据生成 vCard，用 ical.js 2.2.1 读回</td><td>两边 FN、邮箱、头衔、换行都读回原值；vCards-js 额外写入 REV 时间戳和 TYPE=HOME</td><td>实测通过；保留自写版（浏览器可用、无时间戳）</td></tr></tbody></table></div><p>复现：<code>cd trials &amp;&amp; git clone https://github.com/sethcottle/littlelink &amp;&amp; npm i &amp;&amp; node t2_top3.mjs</code></p><h3>首轮失败与修复</h3><ul><li>ical.js 读回自写 vCard 的 FN 是「王\;小,明」：单值字段不该转义分号。改成只在复合字段 N 里转义，t1 加 1 项检查。</li><li>导出页底部小字对比度 4.32，低于 4.5：axe 报 serious。改深颜色后 3 套版式都是 0。</li><li>t5 里主页面 axe 报 1 个 link-name：下载时临时插入的空链接。改成不挂到页面上。</li></ul><h3>交付流程三分支</h3><figure class='wide'><img src='media/branch.svg' alt='交付流程三分支：正常、超时、人工退回' width='760' height='330'></figure><h3>最值得移植的机制</h3><p>最值得移植：把二维码和 vCard 都做成内联内容，导出一个零外部请求的 HTML。来源是两处：LittleLink 的「一个静态文件就能上线」，加上 qrcode-generator 能逐格读出矩阵（isDark），所以二维码能写成 SVG 路径，不用图片、不用联网。测试时再用 jsQR 解回原文、用 ical.js 读回 vCard，确认导出的文件能被读回。</p><h3>20 张评分卡</h3><div class='repos'><figure class='repo'><img src='diagrams/repo-01.svg' alt='sethcottle/littlelink 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/sethcottle/littlelink' rel='noopener'>sethcottle/littlelink</a> — 纯静态的 Linktree 替代：一个 HTML + CSS，改链接即可上线</figcaption></figure><figure class='repo'><img src='diagrams/repo-02.svg' alt='kazuhikoarase/qrcode-generator 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/kazuhikoarase/qrcode-generator' rel='noopener'>kazuhikoarase/qrcode-generator</a> — 无依赖的二维码生成库，能逐格读出矩阵</figcaption></figure><figure class='repo'><img src='diagrams/repo-03.svg' alt='enesser/vCards-js 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/enesser/vCards-js' rel='noopener'>enesser/vCards-js</a> — Node 里生成 vCard 的库</figcaption></figure><figure class='repo'><img src='diagrams/repo-04.svg' alt='kewisch/ical.js 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/kewisch/ical.js' rel='noopener'>kewisch/ical.js</a> — 解析 iCalendar 和 vCard</figcaption></figure><figure class='repo'><img src='diagrams/repo-05.svg' alt='cozmo/jsQR 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/cozmo/jsQR' rel='noopener'>cozmo/jsQR</a> — 纯 JS 二维码识别</figcaption></figure><figure class='repo'><img src='diagrams/repo-06.svg' alt='timothystewart6/littlelink-server 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/timothystewart6/littlelink-server' rel='noopener'>timothystewart6/littlelink-server</a> — LittleLink 的 Docker 版，用环境变量配置</figcaption></figure><figure class='repo'><img src='diagrams/repo-07.svg' alt='dequelabs/axe-core 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/dequelabs/axe-core' rel='noopener'>dequelabs/axe-core</a> — 可访问性自动检查引擎</figcaption></figure><figure class='repo'><img src='diagrams/repo-08.svg' alt='nayuki/QR-Code-generator 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/nayuki/QR-Code-generator' rel='noopener'>nayuki/QR-Code-generator</a> — 多语言二维码库，代码注重可读</figcaption></figure><figure class='repo'><img src='diagrams/repo-09.svg' alt='microsoft/playwright 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/microsoft/playwright' rel='noopener'>microsoft/playwright</a> — 浏览器自动化</figcaption></figure><figure class='repo'><img src='diagrams/repo-10.svg' alt='soldair/node-qrcode 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/soldair/node-qrcode' rel='noopener'>soldair/node-qrcode</a> — Node / 浏览器二维码库，带命令行</figcaption></figure><figure class='repo'><img src='diagrams/repo-11.svg' alt='LinkStackOrg/LinkStack 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/LinkStackOrg/LinkStack' rel='noopener'>LinkStackOrg/LinkStack</a> — 自托管的链接主页系统，带后台</figcaption></figure><figure class='repo'><img src='diagrams/repo-12.svg' alt='calcom/cal.com（API 返回 calcom/cal.diy） 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/calcom/cal.com' rel='noopener'>calcom/cal.com</a> — 开源预约排期基础设施</figcaption></figure><figure class='repo'><img src='diagrams/repo-13.svg' alt='schedule-x/schedule-x 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/schedule-x/schedule-x' rel='noopener'>schedule-x/schedule-x</a> — 现代 JS 日历组件</figcaption></figure><figure class='repo'><img src='diagrams/repo-14.svg' alt='lukevella/rallly 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/lukevella/rallly' rel='noopener'>lukevella/rallly</a> — 开源约时间投票</figcaption></figure><figure class='repo'><img src='diagrams/repo-15.svg' alt='gurusabarish/hugo-profile 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/gurusabarish/hugo-profile' rel='noopener'>gurusabarish/hugo-profile</a> — Hugo 个人主页主题</figcaption></figure><figure class='repo'><img src='diagrams/repo-16.svg' alt='alextselegidis/easyappointments 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/alextselegidis/easyappointments' rel='noopener'>alextselegidis/easyappointments</a> — 自托管预约系统</figcaption></figure><figure class='repo'><img src='diagrams/repo-17.svg' alt='fullcalendar/fullcalendar 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/fullcalendar/fullcalendar' rel='noopener'>fullcalendar/fullcalendar</a> — 成熟的日历组件</figcaption></figure><figure class='repo'><img src='diagrams/repo-18.svg' alt='RyanFitzgerald/devportfolio 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/RyanFitzgerald/devportfolio' rel='noopener'>RyanFitzgerald/devportfolio</a> — Astro + Tailwind 的极简作品集</figcaption></figure><figure class='repo'><img src='diagrams/repo-19.svg' alt='jeroendesloovere/vcard 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/jeroendesloovere/vcard' rel='noopener'>jeroendesloovere/vcard</a> — PHP 的 vCard 生成和解析</figcaption></figure><figure class='repo'><img src='diagrams/repo-20.svg' alt='simple-icons/simple-icons 评分卡' loading='lazy' width='560' height='300'><figcaption><a href='https://github.com/simple-icons/simple-icons' rel='noopener'>simple-icons/simple-icons</a> — 品牌图标 SVG 合集</figcaption></figure></div><h3>没有纳入</h3><div class="tw"><table class=""><thead><tr><th>仓库</th><th>原因</th></tr></thead><tbody><tr><td>EddieHubCommunity/BioDrop</td><td>仓库已归档，最新提交 2024-07-01</td></tr><tr><td>picocss/pico</td><td>API 显示已归档</td></tr><tr><td>davidshimjs/qrcodejs</td><td>最新提交在 2015 年</td></tr><tr><td>LinkStackOrg/linkstack-docker</td><td>和 LinkStack 重复</td></tr><tr><td>nextcloud/calendar</td><td>依赖 Nextcloud</td></tr><tr><td>ixartz/Astro-boilerplate</td><td>API 未识别许可证，未逐文件核对</td></tr><tr><td>zpao/qrcode.react</td><td>React 组件；API 许可读数为 NOASSERTION</td></tr><tr><td>zackha/linkfree、adamghill/littlelink-server</td><td>连接器无法读取，未核验，不纳入</td></tr></tbody></table></div></section>
-<section id="principles"><p class="no">No. 04</p><h2>第一性原理 7 问</h2><div class='qa'><p class='q'>1. 访客打开这一页，最终要完成什么？</p><p>知道「你做什么、多少钱、怎么约」，然后发起预约。其他都是装饰。</p></div><div class='qa'><p class='q'>2. 最小可交付是什么？</p><p>一个 HTML 文件：不依赖外部字体、脚本、图片，放到任何静态托管都能打开。</p></div><div class='qa'><p class='q'>3. 哪些东西必须由买家自己决定？</p><p>公开哪些联系方式、价格、域名和托管。生成器只给默认值和提示。</p></div><div class='qa'><p class='q'>4. 什么会让买家后悔买？</p><p>部署不会、页面里泄露了手机号、和免费的差不多。分别对应：代部署、默认隐藏 + 提示、服务结构化。</p></div><div class='qa'><p class='q'>5. 哪些环节可以完全自动？</p><p>生成、导出、二维码、vCard、检查；部署和文案仍要人（推断）。</p></div><div class='qa'><p class='q'>6. 怎么证明它能用？</p><p>导出的二维码能解回原文、vCard 能被 ical.js 读回、axe 无严重问题、375px 不溢出。都在 #verify。</p></div><div class='qa'><p class='q'>7. 怎么证明有人买？</p><p>还没法证明：没有任何成交样本。只能靠 7 天验证。</p></div><p class='lead'>结论：做，但把它当引流款和 02 的附赠页。行动：① 你确认首发人群和价格；② 我按 D2–D3 补 2 个虚构人设和上架草稿；③ 你本人上架，7 天后按成功线 / 止损线决定。</p></section>
-<section id="scale"><p class="no">No. 06</p><h2>规模放大 100 倍：不改代码会先坏在哪</h2><p>只做分析，代码没有改动。</p><div class="tw"><table class=""><thead><tr><th>放大什么</th><th>先坏在哪</th><th>以后怎么改</th></tr></thead><tbody><tr><td>买家多 100 倍（每天几十单）</td><td>代部署全靠人工，先崩的是交付时间；生成器本身是静态页，不受影响</td><td>把代部署拆成「买家填表 → 自动生成 → 人工只做发布」</td></tr><tr><td>版式多 100 倍</td><td>CSS 写在一个对象里，几百套版式会互相覆盖，测试只覆盖 3 套</td><td>版式改成独立文件，每套跑同样的 axe 和溢出检查</td></tr><tr><td>导出页访问量多 100 倍</td><td>导出页是纯静态，托管平台扛得住（推断）；先遇到的是免费额度</td><td>部署说明里写清各平台额度，由买家选</td></tr><tr><td>内容长 100 倍（介绍、服务很长）</td><td>二维码只编码发布网址，不受内容长度影响；先坏的是预览：iframe 固定 560px 高，长内容要在框里滚动，买家看不到整页（推断）</td><td>以后加「全屏预览」；二维码维持只放网址（t2：1504 字节已到版本 32，太密不适合印刷）</td></tr><tr><td>行业多 100 倍</td><td>示例数据和提示文案写死在一套里</td><td>行业词表和示例单独成 JSON</td></tr><tr><td>语言多 100 倍</td><td>界面和导出页文案都是中文写死</td><td>先不做；有需求再抽出文案表</td></tr><tr><td>盗版 100 倍</td><td>单文件 HTML 极易被转卖，代码层无法防</td><td>不靠代码防盗，靠代部署和更新服务</td></tr></tbody></table></div></section>
-<section id="risks"><p class="no">No. 07</p><h2>20 项风险，对照 HMI 求职主线</h2><div class="tw"><table class=""><thead><tr><th>#</th><th>风险</th><th>后果</th><th>对 HMI 主线</th><th>处理</th></tr></thead><tbody><tr><td>1</td><td>和 HMI 主线抢时间</td><td>每周投入超过 4 小时就影响作品集进度</td><td>直接冲突：时间是主线最稀缺的资源</td><td>设上限：7 天验证后不达成功线即停</td></tr><tr><td>2</td><td>作品集里出现「建站副业」</td><td>面试官可能质疑专注度（推断）</td><td>冲突：要控制作品集叙事</td><td>作品集只讲生成器的交互和可访问性，不讲卖货</td></tr><tr><td>3</td><td>同类免费开源</td><td>LittleLink 等 MIT 免费</td><td>无关主线</td><td>收费只放在代部署和文案</td></tr><tr><td>4</td><td>没有成交样本</td><td>所有价格都是建议值</td><td>无关主线</td><td>7 天验证，按止损线退出</td></tr><tr><td>5</td><td>买家不会部署</td><td>退款、差评</td><td>间接：练「给非专业用户写步骤」，和座舱新手引导同类</td><td>图文步骤 + 代部署档</td></tr><tr><td>6</td><td>页面泄露买家手机号</td><td>骚扰、诈骗</td><td>相关：隐私默认值也是座舱设计的考点</td><td>默认不公开，勾选才出现并提示</td></tr><tr><td>7</td><td>示例人物被当成真人</td><td>误导</td><td>无关主线</td><td>所有示例标「虚构」，导出页底部带标记</td></tr><tr><td>8</td><td>买家上传侵权图片</td><td>版权纠纷</td><td>无关主线</td><td>生成器不处理图片；售后条款写明</td></tr><tr><td>9</td><td>平台规则变动</td><td>虚拟商品、站外链接被限（未核实）</td><td>无关主线</td><td>你本人确认规则后再上架</td></tr><tr><td>10</td><td>国内访问 GitHub Pages 不稳定</td><td>访客打不开（推断）</td><td>无关主线</td><td>说明里列国内托管 + 备案选项，由买家决定</td></tr><tr><td>11</td><td>备案和域名费用纠纷</td><td>买家以为全包</td><td>无关主线</td><td>上架页写清哪些费用由买家承担</td></tr><tr><td>12</td><td>预约邮件进垃圾箱</td><td>错过客户</td><td>无关主线</td><td>提醒买家用常用邮箱，自测一次</td></tr><tr><td>13</td><td>表单示例被当成真表单</td><td>访客以为提交了</td><td>相关：「看起来能点但不能点」的状态设计，座舱里同样要处理</td><td>按钮禁用并写明「示例，不提交」</td></tr><tr><td>14</td><td>二维码太密扫不出</td><td>现场扫码失败</td><td>相关：扫码距离和尺寸，和车内屏幕的可读距离是同一类问题</td><td>二维码默认只放网址；长内容测到 1500 字节仍能解码，但打印要够大</td></tr><tr><td>15</td><td>vCard 在某些手机上乱码</td><td>联系人名字错</td><td>无关主线</td><td>只用 ical.js 验证过；iOS / 安卓真机未测，标受限</td></tr><tr><td>16</td><td>可访问性被忽视</td><td>老人或读屏用户用不了</td><td>强相关：车企越来越看重可访问性（推断）</td><td>axe 检查 + 对比度修正</td></tr><tr><td>17</td><td>售后无限修改</td><td>时间失控</td><td>无关主线</td><td>修改次数写进档位</td></tr><tr><td>18</td><td>和 02 作品集方向重复</td><td>两个产品互相吃单</td><td>相关：和 02 作品集方向分工</td><td>23 只做一页接单名片，可做 02 附赠</td></tr><tr><td>19</td><td>AI 生成配图被当作真实作品</td><td>可信度问题</td><td>相关：作品集里 AI 图必须标注</td><td>三张图都标「AI 生成」，只做氛围图</td></tr><tr><td>20</td><td>长期维护成本</td><td>浏览器或平台变化后要改</td><td>间接：单文件思路也适合做面试 Demo</td><td>单文件、无依赖，维护面最小</td></tr></tbody></table></div></section>
-<section id="models"><p class="no">No. 08</p><h2>20 个思维模型</h2><div class="tw"><table class=""><thead><tr><th>#</th><th>模型</th><th>在本方向怎么用</th></tr></thead><tbody><tr><td>1</td><td>第一性原理</td><td>页面只为「知道做什么、多少钱、怎么约」服务</td></tr><tr><td>2</td><td>最小可行产品</td><td>一个 HTML 文件 + 生成器就是全部 MVP</td></tr><tr><td>3</td><td>默认值效应</td><td>电话、微信默认不公开；大多数人不会去改默认值</td></tr><tr><td>4</td><td>漏斗</td><td>曝光 → 打开 → 预约 → 成交，每层分开记数</td></tr><tr><td>5</td><td>机会成本</td><td>每小时花在这里，就少一小时做 HMI 作品集</td></tr><tr><td>6</td><td>止损线</td><td>提前写好退出条件，避免沉没成本</td></tr><tr><td>7</td><td>杠铃策略</td><td>一端是零成本模板，另一端是高价代部署，中间不做</td></tr><tr><td>8</td><td>长尾</td><td>行业词表 + 示例数据，每个细分就是一个 SKU（推断）</td></tr><tr><td>9</td><td>护城河</td><td>代码没有护城河；服务速度和文案能力才有</td></tr><tr><td>10</td><td>反向思考</td><td>先列「买家为什么会后悔」，再设计功能</td></tr><tr><td>11</td><td>二阶效应</td><td>公开手机号带来骚扰，骚扰带来差评</td></tr><tr><td>12</td><td>帕累托</td><td>服务与报价这一块决定大部分转化（推断）</td></tr><tr><td>13</td><td>约束理论</td><td>瓶颈在代部署的人工，不在生成器</td></tr><tr><td>14</td><td>可逆与不可逆</td><td>上架、公开联系方式是不可逆动作，必须你本人确认</td></tr><tr><td>15</td><td>能力圈</td><td>交互和信息层级是你的强项；支付和合规不是，所以不做</td></tr><tr><td>16</td><td>复利</td><td>生成器、检查脚本、版式可在 02、HMI Demo 里复用</td></tr><tr><td>17</td><td>奥卡姆剃刀</td><td>能用 mailto 解决的预约，就不接日历系统</td></tr><tr><td>18</td><td>证据分级</td><td>已知证据、推断、建议值分开写</td></tr><tr><td>19</td><td>红队</td><td>测试里故意喂手机号、详细地址、javascript: 链接</td></tr><tr><td>20</td><td>回归测试</td><td>每次改版式都重跑 t1、t2、t5</td></tr></tbody></table></div><h3>补充模型</h3><div class="tw"><table class=""><thead><tr><th>模型</th><th>怎么用</th></tr></thead><tbody><tr><td>费茨定律</td><td>预约按钮高度 ≥ 44px，手机上好点</td></tr><tr><td>希克定律</td><td>预约方式只给三选一，版式只给三套</td></tr><tr><td>信息气味</td><td>服务名后面紧跟价格和时长，访客不必再问</td></tr></tbody></table></div></section>
-<section id="rounds"><p class="no">No. 09</p><h2>去 AI 味：5 轮修改</h2><div class="round"><h3>R1 · 套话和口头禅</h3><p><b>发现：</b>扫描页面正文：「直接」3 处、「真的」1 处。其中「生成器可以直接用」「可以直接写成 SVG 路径」「保证导出的东西真的能用」三处不带信息，最后一句还把「能被读回」说成了「保证能用」。</p><p><b>改动：</b>删掉两处「直接」；最后一句改成「确认导出的文件能被读回」。剩下的「直接冲突」是风险表里的实义词，保留。</p><p><b>结果：</b>「直接」3 → 1，「真的」1 → 0（页面正文计数）</p></div><div class="round"><h3>R2 · 事实对账</h3><p><b>发现：</b>放大分析里写「vCard 的 NOTE 很长时二维码会到 30+ 版本」。查代码：app.js 和 cardkit-core.js 里 qrSvg 只接收发布网址，二维码从来不编码 vCard，这一行描述的风险不存在。</p><p><b>改动：</b>改成真正会先坏的地方：预览框固定 560px 高，长内容只能在框里滚动（推断）；二维码维持只放网址，并引用 t2 的数据（1504 字节已到版本 32）。</p><p><b>结果：</b>错误描述 1 → 0 处（index.html、report.md 都已重新生成）</p></div><div class="round"><h3>R3 · 说的和画的对不上</h3><p><b>发现：</b>桌面截图里，首屏标题被挤到 504px 以下，上方大片空白：装饰用的裁切角 .crop 是普通 div，占了网格第一格。另外导出页的服务行「界面诊断599 元起」名称和价格贴在一起，间距 0px。</p><p><b>改动：</b>.crop 改为绝对定位、不占网格；导出页 .svc span 加 0.6em 左边距。</p><p><b>结果：</b>标题顶部 504px → 132px；名称和价格间距 0px → 10px（trials/r3_measure.mjs 测量）</p></div><div class="round"><h3>R4 · 说大话检查</h3><p><b>发现：</b>导出页底部写「不收集访客信息」，上架标题也写了一次。页面本身确实没有统计脚本，但 GitHub Pages 等托管平台会记录访问日志，这句话页面作者保证不了。</p><p><b>改动：</b>导出页改成「本页不含统计脚本和第三方资源；托管平台可能记录访问日志」；上架标题改成「页面不放统计脚本」；不做清单和风险表补上托管日志的说明。</p><p><b>结果：</b>「不收集访客信息」导出页 1 → 0、主页面 1 → 0</p></div><div class="round"><h3>R5 · 按买家（咨询师）的眼光读导出页</h3><p><b>发现：</b>示例有两项服务，但唯一的「发邮件预约」按钮主题固定是「预约：界面诊断」。访客想约第二项「交互方案」，邮件主题也会写成第一项，咨询师收到后还要再问一遍。</p><p><b>改动：</b>邮件模式下每项服务后面加「约这项」链接，主题带上服务名；总按钮的主题改成「预约咨询」，正文里服务一栏留「（请填写）」。t1 加 2 项检查。</p><p><b>结果：</b>导出页邮件主题 [预约：界面诊断] → [预约：界面诊断, 预约：交互方案, 预约咨询]；t1 27 → 29 项全部通过</p></div></section>
-<section id="verify"><p class="no">No. 10</p><h2>验证</h2><p>只列能复现的检查。命令：<code>cd trials &amp;&amp; node t1_core.js &amp;&amp; node t2_top3.mjs &amp;&amp; node t5_tool.mjs</code></p><div class="tw"><table class=""><thead><tr><th>检查</th><th>结果</th><th>原始数据</th></tr></thead><tbody><tr><td>t1 核心单测（Node）</td><td>29/29 通过，其中负样本 4 项</td><td>trials/t1_out.json</td></tr><tr><td>t2 导出页 axe（3 套版式，375px）</td><td>critical + serious 合计 0；横向溢出 0/0/0 px；体积约 10.7/10.7/10.8 KB</td><td>trials/t2_out.json</td></tr><tr><td>t2 对照 LittleLink（375px）</td><td>axe serious 17（全部是颜色对比度）；横向溢出 0 px；页面加资源约 487 KB</td><td>trials/t2_out.json</td></tr><tr><td>t2 二维码容量（M 纠错）</td><td>6 种长度全部解码一致，最长 1504 字节为版本 32；2400 字节超出容量，库会报错</td><td>trials/t2_out.json</td></tr><tr><td>t2 vCard 互读（ical.js 裁判）</td><td>自写版读回 FN「王;小,明」；vCards-js 版读回「王;小,明」</td><td>trials/t2_out.json</td></tr><tr><td>t5 页面生成器（Chromium）</td><td>23/23 项通过</td><td>trials/t5_out.json</td></tr><tr><td>t5 axe 主页面</td><td>critical 0，serious 0</td><td>trials/t5_out.json</td></tr><tr><td>t5 手机宽度 375px</td><td>主页面横向溢出 0 px</td><td>trials/t5_out.json</td></tr><tr><td>t5 外部请求</td><td>主页面只请求本站 1 个来源</td><td>trials/t5_out.json</td></tr></tbody></table></div><h3>没验证的</h3><ul><li>真实成交、咨询量：没有任何样本，所有价格是建议值</li><li>iOS / 安卓真机扫码和导入 vCard：未测，只用 jsQR 和 ical.js 验证</li><li>国内网络访问 GitHub Pages 的速度：未测</li><li>买家能否自部署：要靠 7 天验证</li></ul></section></main><footer class="colophon"><p>示例人物、案例、邮箱全部虚构。价格为建议值，判断标推断。仓库：<a href="https://github.com/wulinjun007/sidebiz-23-minimal-card-booking">github.com/wulinjun007/sidebiz-23-minimal-card-booking</a>。本页不含统计脚本。</p></footer>
+<section id="brief" class="section alt" aria-labelledby="h-brief"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 01</span><span class="eyebrow-sep" aria-hidden="true"></span><span>BRIEF</span></p><h2 id="h-brief">需求重写与 ①–⑤</h2><p class="sec-sub">先判断值不值得做，再拆客户、MVP、定价和 7 天验证。</p></header><div class="verdict card" data-reveal>
+<div class="verdict-copy"><span class="tag lime">结论</span><p>值得做 7 天验证，但只能当「低价引流款」：GitHub 上已有 MIT 许可的免费同类（LittleLink，本次核验），单卖模板很难有溢价（推断）。能收钱的是「代部署 + 文案整理」，也就是帮买家把内容填好、发布好。首发人群选咨询师 / 教练。</p></div>
+<div class="verdict-chips" aria-label="关键判断"><span class="chip">7 天验证</span><span class="chip">低价引流款</span><span class="chip">收费在代部署 + 文案</span><span class="chip">首发：咨询师 / 教练</span><span class="chip muted">含推断</span></div>
+</div><h3 class="sub-h" data-reveal>先问 4 个问题</h3><div class="grid-2 q-grid" data-stagger><article class="card q-card" data-reveal><span class="num">01</span><h4>买家到底缺的是模板，还是「把自己的服务说清楚」？</h4><p>多数自由职业者缺的是后者：不知道服务怎么拆、价格怎么写（推断）。所以生成器把「服务名 / 价格 / 时长 / 一句话结果」做成必填结构，版式反而是次要的。</p></article><article class="card q-card" data-reveal><span class="num">02</span><h4>买家能不能自己部署？</h4><p>未知，这是本方向最大的缺口。7 天验证里单独统计「选代部署的比例」；生成器导出单个 HTML，能拖进任何静态托管，降低自部署门槛。</p></article><article class="card q-card" data-reveal><span class="num">03</span><h4>预约要接到什么程度？</h4><p>只到「发起」：邮件预约链接、买家自己的外部预约链接、或者一个不提交数据的表单示例。不接支付、不接日历、不存访客数据，售后边界才守得住。</p></article><article class="card q-card" data-reveal><span class="num">04</span><h4>和免费的 Linktree 类产品比，凭什么收钱？</h4><p>免费产品主要是链接列表；本模板多了「服务与报价」「预约说明」「vCard」三块，且导出后不依赖平台（推断）。但 LittleLink 这类开源项目同样免费，所以收费点放在代部署和文案上。</p></article></div><div class="statement" data-reveal><p class="eyebrow">重写后的需求</p><p class="statement-text">为咨询师 / 教练、设计师 / 摄影师、独立老师做一套一页式「名片 + 服务预约」网页模板：3 套版式，一个在线生成器，导出单文件 HTML、vCard 和二维码；预约只做发起，不做支付和数据收集。用 7 天验证两件事：有没有人为它付钱；付钱的人里有多少需要代部署。</p></div><h3 class="sub-h" data-reveal>和 02、03 的分工</h3><div class="grid-3 split-grid" data-stagger><article class="card split-card" data-reveal>
+<header><span class="card-kicker">对照方向</span></header><h4>02 作品集网页半标品</h4><p>面向求职者，展示作品过程，多页，重叙事</p>
+<div class="kv"><span>和 23 的边界</span><p>23 只做一页，重点是服务、报价和预约；不放长案例</p></div></article><article class="card split-card" data-reveal>
+<header><span class="card-kicker">对照方向</span></header><h4>03 作品集叙事</h4><p>帮人写作品故事和面试讲法</p>
+<div class="kv"><span>和 23 的边界</span><p>23 里的「案例」只留一句话结果，长故事链接到 02 / 03 的产出</p></div></article><article class="card split-card is-current" data-reveal>
+<header><span class="tag lime">当前</span></header><h4>本方向 23</h4><p>面向接单的自由职业者，卖的是「能被找到、能被预约」</p>
+<div class="kv"><span>和 23 的边界</span><p>可以作为 02 的附赠页：作品集 + 一页接单名片</p></div></article></div><h3 class="sub-h" data-reveal>① 三类客户与付费触发点</h3><div class="grid-3 persona-grid" data-stagger><article class="card persona-card is-primary" data-reveal>
+<header><span class="tag lime">首发</span><h4>咨询师 / 教练</h4></header>
+<dl class="facts">
+<div><dt>要展示什么</dt><dd>资历、方法、1–3 个服务包和价格、适合谁</dd></div>
+<div><dt>怎么接预约</dt><dd>邮件或外部预约链接；先沟通再付款</dd></div>
+<div><dt>付费触发点（推断）</dt><dd>朋友圈、小红书简介里要放一个「正式」的链接</dd></div>
+<div class="fact-em"><dt>结论</dt><dd>首发：服务结构清楚，价格容易写（推断）</dd></div>
+</dl></article><article class="card persona-card" data-reveal>
+<header><span class="tag ">次选</span><h4>设计师 / 摄影师</h4></header>
+<dl class="facts">
+<div><dt>要展示什么</dt><dd>作品缩略、档期、套餐</dd></div>
+<div><dt>怎么接预约</dt><dd>表单或私信；常需要看样片</dd></div>
+<div><dt>付费触发点（推断）</dt><dd>接单旺季前换主页</dd></div>
+<div class="fact-em"><dt>结论</dt><dd>次选：更需要作品集（交给 02），图片版权要买家自负</dd></div>
+</dl></article><article class="card persona-card" data-reveal>
+<header><span class="tag ">次选</span><h4>独立老师</h4></header>
+<dl class="facts">
+<div><dt>要展示什么</dt><dd>课程、试听、时间表</dd></div>
+<div><dt>怎么接预约</dt><dd>固定时段 + 报名表</dd></div>
+<div><dt>付费触发点（推断）</dt><dd>招生季</dd></div>
+<div class="fact-em"><dt>结论</dt><dd>次选：常用平台自带报名，替代多（推断）</dd></div>
+</dl></article></div><h3 class="sub-h" data-reveal>② MVP 与不做清单</h3><div class="mvp-grid" data-stagger><div class="card mvp-card" data-reveal><p class="card-kicker">MVP 模块</p><ol class="module-list"><li><span class="module-num">01</span><div><h4>介绍</h4><p>名字、头衔、一句话结果、城市或「线上」</p></div></li><li><span class="module-num">02</span><div><h4>案例</h4><p>最多 2 条，每条一句话结果，可带链接</p></div></li><li><span class="module-num">03</span><div><h4>服务与报价</h4><p>名称 / 价格 / 时长 / 一句话说明，最多 3 项</p></div></li><li><span class="module-num">04</span><div><h4>预约入口</h4><p>三选一：邮件预约（自动带上时段）、外部预约链接、表单示例（不提交）</p></div></li><li><span class="module-num">05</span><div><h4>联系方式</h4><p>默认只放邮箱；电话、微信要手动勾选才会出现，并有提示</p></div></li></ol></div><div class="card mvp-card" data-reveal><p class="card-kicker">3 套版式</p><div class="layout-list"><div class="layout-item"><div class="layout-thumb l-centered" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div><h4>居中名片</h4><p>内容少的人，手机上一屏读完</p></div></div><div class="layout-item"><div class="layout-thumb l-split" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div><h4>左右分栏</h4><p>电脑上左边名片、右边服务，适合 3 项服务</p></div></div><div class="layout-item"><div class="layout-thumb l-ledger" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div><h4>账簿清单</h4><p>服务多、价格要对齐的人</p></div></div></div></div></div><div class="grid-3 deploy-grid" data-stagger><article class="card deploy-card" data-reveal><span class="num">01</span><h4>自己部署</h4><p>把导出的 HTML 拖到 GitHub Pages、Cloudflare Pages、Vercel 或 Netlify；附图文步骤</p></article><article class="card deploy-card" data-reveal><span class="num">02</span><h4>国内托管</h4><p>对象存储静态网站 + 自有域名需要 ICP 备案，费用和流程由买家自己办（未核实具体费用）</p></article><article class="card deploy-card" data-reveal><span class="num">03</span><h4>代部署</h4><p>卖家用买家提供的内容生成并发布到买家自己的账号，或交付文件</p></article></div><div class="card notdo" data-reveal><header><span class="tag red">不做</span><h4>7 条明确不做</h4><p>守住售后边界，也守住时间。</p></header><ul class="x-list"><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>不做支付、订金、分账</li><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>不做账号、后台、数据库</li><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>页面里不收集、不统计访客信息（导出页不带统计脚本；托管平台自己的访问日志不归页面控制）</li><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>不接日历同步</li><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>不做小程序</li><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>不提供人物照片和案例图片；示例全部虚构</li><li><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>不代买域名、不代办备案</li></ul></div><h3 class="sub-h" data-reveal>③ 定价阶梯（建议值）</h3><div class="grid-3 price-grid" data-stagger><article class="card price-card" data-reveal>
+<header><p class="price-tier">模板（自助）</p></header>
+<p class="price"><strong>19.9</strong><span>元</span></p>
+<div class="price-body"><div><span class="mini-label">包含</span><p>生成器 + 3 套版式 + 部署图文步骤</p></div><div><span class="mini-label">修改与售后</span><p>不含修改；7 天内文字答疑</p></div></div></article><article class="card price-card is-featured" data-reveal>
+<header><p class="price-tier">模板 + 代部署</p><span class="tag lime">收费点</span></header>
+<p class="price"><strong>99</strong><span>元</span></p>
+<div class="price-body"><div><span class="mini-label">包含</span><p>按买家提供的文字生成并发布，交付链接和文件</p></div><div><span class="mini-label">修改与售后</span><p>1 次文字替换；托管和域名费用买家承担</p></div></div></article><article class="card price-card" data-reveal>
+<header><p class="price-tier">轻定制</p></header>
+<p class="price"><strong>299</strong><span>元起</span></p>
+<div class="price-body"><div><span class="mini-label">包含</span><p>改配色、字体、模块顺序，加 1 个自定义模块</p></div><div><span class="mini-label">修改与售后</span><p>2 轮修改；超出另报价</p></div></div></article></div><p class="note" data-reveal>以上都是建议值，没有成交样本支撑。闲鱼可以设置自动发货发送下载说明（推断，需你在平台确认规则）；代部署和轻定制必须人工交付。</p><h3 class="sub-h" data-reveal>④ 7 天验证</h3><ol class="plan-timeline" data-stagger><li class="card timeline-step" data-reveal><span class="timeline-day">D1</span><div><h4>用本页生成器做 1 套完整演示（虚构人设），发布到 GitHub Pages</h4><p><span class="mini-label">完成标准</span>演示链接可打开，手机不溢出</p></div></li><li class="card timeline-step" data-reveal><span class="timeline-day">D2</span><div><h4>再做 2 个虚构人设（摄影师、老师），截 6 张图</h4><p><span class="mini-label">完成标准</span>每张图只放虚构信息</p></div></li><li class="card timeline-step" data-reveal><span class="timeline-day">D3</span><div><h4>写闲鱼和小红书上架草稿（标题、正文、价格），只写不发</h4><p><span class="mini-label">完成标准</span>草稿交给你确认</p></div></li><li class="card timeline-step" data-reveal><span class="timeline-day">D4</span><div><h4>你本人确认后上架；我不替你发布</h4><p><span class="mini-label">完成标准</span>上架由你操作</p></div></li><li class="card timeline-step" data-reveal><span class="timeline-day">D5–D7</span><div><h4>记录咨询数、问的问题、成交数、选代部署的比例</h4><p><span class="mini-label">完成标准</span>每天一行记录</p></div></li></ol><div class="grid-2 threshold-grid" data-stagger><div class="threshold ok" data-reveal><p class="eyebrow">成功线（建议值）</p><p>7 天内有效咨询 <strong>≥ 10</strong> 次，且成交 <strong>≥ 2</strong> 单（任意档位）。</p></div><div class="threshold stop" data-reveal><p class="eyebrow">止损线（建议值）</p><p>7 天有效咨询 <strong>&lt; 3</strong> 次，或成交 <strong>0 单</strong> → 停止单独上架，把生成器并入 02 作品集网页，当附赠页。</p></div></div><h3 class="sub-h" data-reveal>⑤ 标题、演示结构、风险</h3><div class="grid-2 titles-grid" data-stagger><div class="card titles-card" data-reveal><p class="card-kicker">上架标题备选</p><ol class="title-list"><li><span class="num">01</span><p>一页式个人主页｜咨询师 / 教练接单名片，含报价和预约入口，可代部署</p></li><li><span class="num">02</span><p>极简个人名片网页模板｜手机一屏读完，导出单个 HTML，附通讯录名片和二维码</p></li><li><span class="num">03</span><p>自由职业者服务预约页｜3 套版式，填表生成，页面不放统计脚本</p></li></ol></div><div class="card titles-card" data-reveal><p class="card-kicker">演示 6 张图</p><ol class="title-list demo-list"><li><span class="num">01</span><p><strong>首图</strong>：手机里打开的名片页（虚构人设）</p></li><li><span class="num">02</span><p><strong>第 2 张</strong>：3 套版式对比</p></li><li><span class="num">03</span><p><strong>第 3 张</strong>：生成器填表 → 实时预览</p></li><li><span class="num">04</span><p><strong>第 4 张</strong>：扫码 → 存入通讯录</p></li><li><span class="num">05</span><p><strong>第 5 张</strong>：价格档位和售后边界</p></li><li><span class="num">06</span><p><strong>第 6 张</strong>：部署方式（自己部署 / 代部署）</p></li></ol></div></div><div class="card risk-mini" data-reveal><p class="card-kicker">风险与处理</p><div class="risk-mini-grid"><div><h4>示例人物与图片</h4><p>全部虚构；生成器不提供照片；买家自己上传的图片版权由买家负责</p></div><div><h4>域名和托管费用</h4><p>GitHub Pages 等可免费托管；自有域名、国内备案的费用和时间由买家承担，上架页写清</p></div><div><h4>访客隐私</h4><p>导出页不带统计、不带外链字体、表单示例不提交；默认不公开电话和微信。托管平台可能记录访问日志，上架页要写明</p></div><div><h4>平台规则</h4><p>闲鱼、小红书对虚拟商品、站外链接的规定需要你本人确认（未核实）</p></div><div><h4>同类免费开源</h4><p>LittleLink（MIT）等免费可用，单卖模板要靠代部署和文案（推断）</p></div><div><h4>买家填真实手机号</h4><p>生成器会提示：电话进页面后任何人都能看到</p></div></div></div><div class="card confirm-card" data-reveal><header><span class="tag blue">需要你本人确认</span><h4>上架前必须由你拍板的 5 件事</h4></header><ul class="check-list"><li><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span>首发人群选「咨询师 / 教练」是否同意</span></li><li><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span>三档价格（建议值）是否接受；代部署是否愿意做</span></li><li><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span>闲鱼自动发货、站外链接规则需要你在平台确认</span></li><li><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span>上架、发帖都由你本人操作；草稿我只写不发</span></li><li><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg><span>如果以后用你自己的真实信息做演示，请先决定公开哪些联系方式</span></li></ul></div><h3 class="sub-h" data-reveal>氛围样张（AI 生成）</h3><div class="grid-2 ai-gallery" data-stagger>
+<figure class="ai-fig" data-reveal><img id="layoutsImg" alt="示意图：三张不同版式的凸版校样（AI 生成）" width="900" height="675"><figcaption><span class="tag">AI 生成</span>三套版式的氛围图，不是真实页面截图。</figcaption></figure>
+<figure class="ai-fig" data-reveal><img id="bookingImg" alt="示意图：印着空白时段格子的预约单（AI 生成）" width="900" height="675"><figcaption><span class="tag">AI 生成</span>图中的方块图案是 AI 画的，不是能扫的二维码。</figcaption></figure>
+</div></div></section>
+<section id="salary" class="section" aria-labelledby="h-salary"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 02</span><span class="eyebrow-sep" aria-hidden="true"></span><span>LADDER</span></p><h2 id="h-salary">四档年薪的 AI 思维（推断）</h2><p class="sec-sub">同一件事，放到四个收入量级里，目标函数完全不同。</p></header><div class="tier-grid" data-stagger><article class="card tier-card" data-reveal>
+<header class="tier-head"><div><span class="tier-index">L1</span><h3>30–80w</h3></div><div class="tier-meter" role="img" aria-label="收入量级 1 / 4"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div></header>
+<dl class="facts">
+<div><dt>怎么看这件事</dt><dd>把一页名片做到能用：结构清楚、手机不溢出、隐私默认关闭</dd></div>
+<div><dt>评估闭环</dt><dd>每改一次版式，跑 t1 单测 + axe + 375px 宽度检查</dd></div>
+<div><dt>对抗检查</dt><dd>故意填手机号、详细地址、javascript: 链接，看是否被拦下</dd></div>
+</dl>
+<div class="tier-goal"><span>目标函数</span><p>访客 10 秒内知道「你做什么、多少钱、怎么约」</p></div>
+</article><article class="card tier-card" data-reveal>
+<header class="tier-head"><div><span class="tier-index">L2</span><h3>100–300w</h3></div><div class="tier-meter" role="img" aria-label="收入量级 2 / 4"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div></header>
+<dl class="facts">
+<div><dt>怎么看这件事</dt><dd>把「名片」看成转化漏斗：曝光 → 打开 → 预约 → 成交，每层可观测（推断）</dd></div>
+<div><dt>评估闭环</dt><dd>上架后按天记录咨询、成交、代部署比例，D7 对照成功线 / 止损线</dd></div>
+<div><dt>对抗检查</dt><dd>让一个不懂建站的人照图文自部署，记录卡在哪一步</dd></div>
+</dl>
+<div class="tier-goal"><span>目标函数</span><p>每小时人工投入带来的成交额（代部署才是主要收入，推断）</p></div>
+</article><article class="card tier-card" data-reveal>
+<header class="tier-head"><div><span class="tier-index">L3</span><h3>500w–千万</h3></div><div class="tier-meter" role="img" aria-label="收入量级 3 / 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div></header>
+<dl class="facts">
+<div><dt>怎么看这件事</dt><dd>把模板变成渠道：同一个生成器，换行业词表就是新的 SKU（推断）</dd></div>
+<div><dt>评估闭环</dt><dd>每个行业 SKU 独立看 7 天数据，低于止损线就下架</dd></div>
+<div><dt>对抗检查</dt><dd>检查同质化：免费开源同类出现后，自己的差异还剩什么</dd></div>
+</dl>
+<div class="tier-goal"><span>目标函数</span><p>可复用资产数 × 每个资产的长期转化，减去维护成本</p></div>
+</article><article class="card tier-card" data-reveal>
+<header class="tier-head"><div><span class="tier-index">L4</span><h3>上亿</h3></div><div class="tier-meter" role="img" aria-label="收入量级 4 / 4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></header>
+<dl class="facts">
+<div><dt>怎么看这件事</dt><dd>不卖模板，卖「自由职业者的经营入口」：主页、预约、收款、复购的完整链路（推断）</dd></div>
+<div><dt>评估闭环</dt><dd>需要真实交易数据和合规团队，个人阶段不可验证</dd></div>
+<div><dt>对抗检查</dt><dd>支付、隐私、平台依赖三个方向做红队：任何一个出事是否会拖垮整体</dd></div>
+</dl>
+<div class="tier-goal"><span>目标函数</span><p>服务方的留存和交易额；本方向只是其中最便宜的入口（推断）</p></div>
+</article></div><div class="callout" data-reveal><span class="tag blue">HMI 求职</span><p>放到 HMI 求职上：这件事练的是「一屏内信息层级 + 隐私默认值 + 可访问性检查」，和座舱卡片设计是同一套功夫（推断）。面试里可以讲：怎么用 axe 和 375px 检查做回归，怎么让危险选项（公开电话）默认关闭并提示后果。</p></div></div></section>
+<section id="github" class="section" aria-labelledby="h-github"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 03</span><span class="eyebrow-sep" aria-hidden="true"></span><span>EVIDENCE</span></p><h2 id="h-github">GitHub 上的 20 个仓库</h2><p class="sec-sub">评分规则：业务适配 40 / 本地远程协同 30 / 运行追踪恢复 20 / 维护许可 10。分数是按规则打的主观分（推断）；许可、最新提交、star 都是 2026-12-17 通过 GitHub API 读取，时间换算为上海时间。</p></header><div class="rubric" data-reveal><div class="rubric-item"><i class="dot s1" aria-hidden="true"></i><span>业务适配</span><strong>40</strong></div><div class="rubric-item"><i class="dot s2" aria-hidden="true"></i><span>本地远程协同</span><strong>30</strong></div><div class="rubric-item"><i class="dot s3" aria-hidden="true"></i><span>运行追踪恢复</span><strong>20</strong></div><div class="rubric-item"><i class="dot s4" aria-hidden="true"></i><span>维护许可</span><strong>10</strong></div></div><div class="card leaderboard" data-reveal><div class="lb-head" aria-hidden="true"><span>排名</span><span>仓库</span><span>四项得分（合计 = 总分）</span><span>总分</span></div><ol class="lb-rows"><li class="lb-row">
+<span class="lb-rank">01</span>
+<div class="lb-repo"><a href="https://github.com/sethcottle/littlelink" target="_blank" rel="noopener">sethcottle/littlelink</a><span class="lb-meta">MIT · ★ 3,166 · 3c9162c</span></div>
+<div class="lb-bar" role="img" aria-label="业务 36/40，协同 27/30，追踪 14/20，许可 9/10"><div class="lb-fill" style="width:86%"><i class="seg s1" style="width:41.86%"></i><i class="seg s2" style="width:31.40%"></i><i class="seg s3" style="width:16.28%"></i><i class="seg s4" style="width:10.47%"></i></div></div>
+<span class="lb-total">86</span>
+</li><li class="lb-row">
+<span class="lb-rank">02</span>
+<div class="lb-repo"><a href="https://github.com/kazuhikoarase/qrcode-generator" target="_blank" rel="noopener">kazuhikoarase/qrcode-generator</a><span class="lb-meta">MIT · ★ 2,399 · 83b7e8f</span></div>
+<div class="lb-bar" role="img" aria-label="业务 33/40，协同 28/30，追踪 16/20，许可 7/10"><div class="lb-fill" style="width:84%"><i class="seg s1" style="width:39.29%"></i><i class="seg s2" style="width:33.33%"></i><i class="seg s3" style="width:19.05%"></i><i class="seg s4" style="width:8.33%"></i></div></div>
+<span class="lb-total">84</span>
+</li><li class="lb-row">
+<span class="lb-rank">03</span>
+<div class="lb-repo"><a href="https://github.com/enesser/vCards-js" target="_blank" rel="noopener">enesser/vCards-js</a><span class="lb-meta">MIT · ★ 440 · 76cfc3e</span></div>
+<div class="lb-bar" role="img" aria-label="业务 32/40，协同 25/30，追踪 15/20，许可 8/10"><div class="lb-fill" style="width:80%"><i class="seg s1" style="width:40.00%"></i><i class="seg s2" style="width:31.25%"></i><i class="seg s3" style="width:18.75%"></i><i class="seg s4" style="width:10.00%"></i></div></div>
+<span class="lb-total">80</span>
+</li><li class="lb-row">
+<span class="lb-rank">04</span>
+<div class="lb-repo"><a href="https://github.com/kewisch/ical.js" target="_blank" rel="noopener">kewisch/ical.js</a><span class="lb-meta">MPL-2.0 · ★ 1,189 · e6b2e61</span></div>
+<div class="lb-bar" role="img" aria-label="业务 27/40，协同 24/30，追踪 17/20，许可 9/10"><div class="lb-fill" style="width:77%"><i class="seg s1" style="width:35.06%"></i><i class="seg s2" style="width:31.17%"></i><i class="seg s3" style="width:22.08%"></i><i class="seg s4" style="width:11.69%"></i></div></div>
+<span class="lb-total">77</span>
+</li><li class="lb-row">
+<span class="lb-rank">05</span>
+<div class="lb-repo"><a href="https://github.com/cozmo/jsQR" target="_blank" rel="noopener">cozmo/jsQR</a><span class="lb-meta">Apache-2.0 · ★ 4,055 · 8e6a036</span></div>
+<div class="lb-bar" role="img" aria-label="业务 25/40，协同 25/30，追踪 17/20，许可 5/10"><div class="lb-fill" style="width:72%"><i class="seg s1" style="width:34.72%"></i><i class="seg s2" style="width:34.72%"></i><i class="seg s3" style="width:23.61%"></i><i class="seg s4" style="width:6.94%"></i></div></div>
+<span class="lb-total">72</span>
+</li><li class="lb-row">
+<span class="lb-rank">06</span>
+<div class="lb-repo"><a href="https://github.com/timothystewart6/littlelink-server" target="_blank" rel="noopener">timothystewart6/littlelink-server</a><span class="lb-meta">MIT · ★ 1,161 · b4b4c4e</span></div>
+<div class="lb-bar" role="img" aria-label="业务 31/40，协同 20/30，追踪 12/20，许可 9/10"><div class="lb-fill" style="width:72%"><i class="seg s1" style="width:43.06%"></i><i class="seg s2" style="width:27.78%"></i><i class="seg s3" style="width:16.67%"></i><i class="seg s4" style="width:12.50%"></i></div></div>
+<span class="lb-total">72</span>
+</li><li class="lb-row">
+<span class="lb-rank">07</span>
+<div class="lb-repo"><a href="https://github.com/dequelabs/axe-core" target="_blank" rel="noopener">dequelabs/axe-core</a><span class="lb-meta">MPL-2.0 · ★ 8,031 · 2c38c3e</span></div>
+<div class="lb-bar" role="img" aria-label="业务 18/40，协同 25/30，追踪 19/20，许可 10/10"><div class="lb-fill" style="width:72%"><i class="seg s1" style="width:25.00%"></i><i class="seg s2" style="width:34.72%"></i><i class="seg s3" style="width:26.39%"></i><i class="seg s4" style="width:13.89%"></i></div></div>
+<span class="lb-total">72</span>
+</li><li class="lb-row">
+<span class="lb-rank">08</span>
+<div class="lb-repo"><a href="https://github.com/nayuki/QR-Code-generator" target="_blank" rel="noopener">nayuki/QR-Code-generator</a><span class="lb-meta">MIT · ★ 6,866 · 9a217d4</span></div>
+<div class="lb-bar" role="img" aria-label="业务 28/40，协同 24/30，追踪 12/20，许可 7/10"><div class="lb-fill" style="width:71%"><i class="seg s1" style="width:39.44%"></i><i class="seg s2" style="width:33.80%"></i><i class="seg s3" style="width:16.90%"></i><i class="seg s4" style="width:9.86%"></i></div></div>
+<span class="lb-total">71</span>
+</li><li class="lb-row">
+<span class="lb-rank">09</span>
+<div class="lb-repo"><a href="https://github.com/microsoft/playwright" target="_blank" rel="noopener">microsoft/playwright</a><span class="lb-meta">Apache-2.0 · ★ 102,689 · d4b2d94</span></div>
+<div class="lb-bar" role="img" aria-label="业务 15/40，协同 25/30，追踪 20/20，许可 10/10"><div class="lb-fill" style="width:70%"><i class="seg s1" style="width:21.43%"></i><i class="seg s2" style="width:35.71%"></i><i class="seg s3" style="width:28.57%"></i><i class="seg s4" style="width:14.29%"></i></div></div>
+<span class="lb-total">70</span>
+</li><li class="lb-row">
+<span class="lb-rank">10</span>
+<div class="lb-repo"><a href="https://github.com/soldair/node-qrcode" target="_blank" rel="noopener">soldair/node-qrcode</a><span class="lb-meta">MIT · ★ 8,197 · 3848ed2</span></div>
+<div class="lb-bar" role="img" aria-label="业务 27/40，协同 22/30，追踪 12/20，许可 5/10"><div class="lb-fill" style="width:66%"><i class="seg s1" style="width:40.91%"></i><i class="seg s2" style="width:33.33%"></i><i class="seg s3" style="width:18.18%"></i><i class="seg s4" style="width:7.58%"></i></div></div>
+<span class="lb-total">66</span>
+</li><li class="lb-row">
+<span class="lb-rank">11</span>
+<div class="lb-repo"><a href="https://github.com/LinkStackOrg/LinkStack" target="_blank" rel="noopener">LinkStackOrg/LinkStack</a><span class="lb-meta">AGPL-3.0 · ★ 3,991 · 35d8205</span></div>
+<div class="lb-bar" role="img" aria-label="业务 30/40，协同 15/30，追踪 12/20，许可 7/10"><div class="lb-fill" style="width:64%"><i class="seg s1" style="width:46.88%"></i><i class="seg s2" style="width:23.44%"></i><i class="seg s3" style="width:18.75%"></i><i class="seg s4" style="width:10.94%"></i></div></div>
+<span class="lb-total">64</span>
+</li><li class="lb-row">
+<span class="lb-rank">12</span>
+<div class="lb-repo"><a href="https://github.com/calcom/cal.com" target="_blank" rel="noopener">calcom/cal.com</a><span class="lb-meta">MIT · ★ 50,909 · ae027bb</span></div>
+<div class="lb-bar" role="img" aria-label="业务 30/40，协同 12/30，追踪 12/20，许可 9/10"><div class="lb-fill" style="width:63%"><i class="seg s1" style="width:47.62%"></i><i class="seg s2" style="width:19.05%"></i><i class="seg s3" style="width:19.05%"></i><i class="seg s4" style="width:14.29%"></i></div></div>
+<span class="lb-total">63</span>
+</li><li class="lb-row">
+<span class="lb-rank">13</span>
+<div class="lb-repo"><a href="https://github.com/schedule-x/schedule-x" target="_blank" rel="noopener">schedule-x/schedule-x</a><span class="lb-meta">MIT · ★ 2,623 · e21b2c2</span></div>
+<div class="lb-bar" role="img" aria-label="业务 20/40，协同 20/30，追踪 10/20，许可 9/10"><div class="lb-fill" style="width:59%"><i class="seg s1" style="width:33.90%"></i><i class="seg s2" style="width:33.90%"></i><i class="seg s3" style="width:16.95%"></i><i class="seg s4" style="width:15.25%"></i></div></div>
+<span class="lb-total">59</span>
+</li><li class="lb-row">
+<span class="lb-rank">14</span>
+<div class="lb-repo"><a href="https://github.com/lukevella/rallly" target="_blank" rel="noopener">lukevella/rallly</a><span class="lb-meta">AGPL-3.0 · ★ 5,409 · 9ed3730</span></div>
+<div class="lb-bar" role="img" aria-label="业务 26/40，协同 12/30，追踪 12/20，许可 8/10"><div class="lb-fill" style="width:58%"><i class="seg s1" style="width:44.83%"></i><i class="seg s2" style="width:20.69%"></i><i class="seg s3" style="width:20.69%"></i><i class="seg s4" style="width:13.79%"></i></div></div>
+<span class="lb-total">58</span>
+</li><li class="lb-row">
+<span class="lb-rank">15</span>
+<div class="lb-repo"><a href="https://github.com/gurusabarish/hugo-profile" target="_blank" rel="noopener">gurusabarish/hugo-profile</a><span class="lb-meta">MIT · ★ 1,093 · 5fc40a9</span></div>
+<div class="lb-bar" role="img" aria-label="业务 24/40，协同 18/30，追踪 8/20，许可 8/10"><div class="lb-fill" style="width:58%"><i class="seg s1" style="width:41.38%"></i><i class="seg s2" style="width:31.03%"></i><i class="seg s3" style="width:13.79%"></i><i class="seg s4" style="width:13.79%"></i></div></div>
+<span class="lb-total">58</span>
+</li><li class="lb-row">
+<span class="lb-rank">16</span>
+<div class="lb-repo"><a href="https://github.com/alextselegidis/easyappointments" target="_blank" rel="noopener">alextselegidis/easyappointments</a><span class="lb-meta">GPL-3.0 · ★ 4,548 · b81e68d</span></div>
+<div class="lb-bar" role="img" aria-label="业务 28/40，协同 10/30，追踪 12/20，许可 7/10"><div class="lb-fill" style="width:57%"><i class="seg s1" style="width:49.12%"></i><i class="seg s2" style="width:17.54%"></i><i class="seg s3" style="width:21.05%"></i><i class="seg s4" style="width:12.28%"></i></div></div>
+<span class="lb-total">57</span>
+</li><li class="lb-row">
+<span class="lb-rank">17</span>
+<div class="lb-repo"><a href="https://github.com/fullcalendar/fullcalendar" target="_blank" rel="noopener">fullcalendar/fullcalendar</a><span class="lb-meta">MIT · ★ 20,840 · 4c1aa07</span></div>
+<div class="lb-bar" role="img" aria-label="业务 18/40，协同 20/30，追踪 10/20，许可 9/10"><div class="lb-fill" style="width:57%"><i class="seg s1" style="width:31.58%"></i><i class="seg s2" style="width:35.09%"></i><i class="seg s3" style="width:17.54%"></i><i class="seg s4" style="width:15.79%"></i></div></div>
+<span class="lb-total">57</span>
+</li><li class="lb-row">
+<span class="lb-rank">18</span>
+<div class="lb-repo"><a href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener">RyanFitzgerald/devportfolio</a><span class="lb-meta">MIT · ★ 5,009 · 852d650</span></div>
+<div class="lb-bar" role="img" aria-label="业务 22/40，协同 18/30，追踪 8/20，许可 7/10"><div class="lb-fill" style="width:55%"><i class="seg s1" style="width:40.00%"></i><i class="seg s2" style="width:32.73%"></i><i class="seg s3" style="width:14.55%"></i><i class="seg s4" style="width:12.73%"></i></div></div>
+<span class="lb-total">55</span>
+</li><li class="lb-row">
+<span class="lb-rank">19</span>
+<div class="lb-repo"><a href="https://github.com/jeroendesloovere/vcard" target="_blank" rel="noopener">jeroendesloovere/vcard</a><span class="lb-meta">MIT · ★ 518 · d6533a1</span></div>
+<div class="lb-bar" role="img" aria-label="业务 20/40，协同 14/30，追踪 10/20，许可 8/10"><div class="lb-fill" style="width:52%"><i class="seg s1" style="width:38.46%"></i><i class="seg s2" style="width:26.92%"></i><i class="seg s3" style="width:19.23%"></i><i class="seg s4" style="width:15.38%"></i></div></div>
+<span class="lb-total">52</span>
+</li><li class="lb-row">
+<span class="lb-rank">20</span>
+<div class="lb-repo"><a href="https://github.com/simple-icons/simple-icons" target="_blank" rel="noopener">simple-icons/simple-icons</a><span class="lb-meta">CC0-1.0 · ★ 26,369 · e435c5f</span></div>
+<div class="lb-bar" role="img" aria-label="业务 15/40，协同 20/30，追踪 6/20，许可 9/10"><div class="lb-fill" style="width:50%"><i class="seg s1" style="width:30.00%"></i><i class="seg s2" style="width:40.00%"></i><i class="seg s3" style="width:12.00%"></i><i class="seg s4" style="width:18.00%"></i></div></div>
+<span class="lb-total">50</span>
+</li></ol></div><h3 class="sub-h" data-reveal>Top 3 实测</h3><div class="grid-3 test-grid" data-stagger><article class="card test-card" data-reveal>
+<header><span class="tag lime">实测通过</span><span class="mono">@3c9162c</span></header>
+<h4>sethcottle/littlelink</h4>
+<p class="kpi-line"><strong>17 → 0</strong><span>axe serious · LittleLink vs 本工具</span></p>
+<dl class="facts">
+<div><dt>做了什么</dt><dd>本机克隆，Chromium 375px 打开，跑 axe，和本工具导出的 3 套版式对照</dd></div>
+<div><dt>结果</dt><dd>LittleLink：axe serious 17（颜色对比度），溢出 0 px，约 487 KB；本工具导出页：serious 0，溢出 0，约 10.7/10.7/10.8 KB</dd></div>
+<div><dt>结论</dt><dd>实测通过；学它的单文件思路，不学它的品牌配色</dd></div>
+</dl></article><article class="card test-card" data-reveal>
+<header><span class="tag lime">实测通过</span><span class="mono">v2.0.4</span></header>
+<h4>kazuhikoarase/qrcode-generator</h4>
+<p class="kpi-line"><strong>6 / 6</strong><span>长度全部解码一致 · 最长 1504 字节到版本 32</span></p>
+<dl class="facts">
+<div><dt>做了什么</dt><dd>6 种长度（44–1504 字节）生成后用 jsQR 解码</dd></div>
+<div><dt>结果</dt><dd>全部一致；1504 字节到版本 32；2400 字节报错「code length overflow. (19220&gt;18672)」</dd></div>
+<div><dt>结论</dt><dd>实测通过；二维码默认只放网址</dd></div>
+</dl></article><article class="card test-card" data-reveal>
+<header><span class="tag lime">实测通过</span><span class="mono">v2.11.1</span></header>
+<h4>enesser/vCards-js</h4>
+<p class="kpi-line"><strong>2 / 2</strong><span>vCard 互相读回一致（ical.js 2.2.1 裁判）</span></p>
+<dl class="facts">
+<div><dt>做了什么</dt><dd>同一份数据生成 vCard，用 ical.js 2.2.1 读回</dd></div>
+<div><dt>结果</dt><dd>两边 FN、邮箱、头衔、换行都读回原值；vCards-js 额外写入 REV 时间戳和 TYPE=HOME</dd></div>
+<div><dt>结论</dt><dd>实测通过；保留自写版（浏览器可用、无时间戳）</dd></div>
+</dl></article></div><div class="codebox" data-reveal><span class="code-label">复现</span><code>cd trials &amp;&amp; git clone https://github.com/sethcottle/littlelink &amp;&amp; npm i &amp;&amp; node t2_top3.mjs</code><button type="button" class="copy-btn" data-copy="cd trials &amp;&amp; git clone https://github.com/sethcottle/littlelink &amp;&amp; npm i &amp;&amp; node t2_top3.mjs"><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>复制</span></button></div><h3 class="sub-h" data-reveal>首轮失败与修复</h3><div class="grid-3 fail-grid" data-stagger><article class="card fail-card" data-reveal><span class="num">01</span><h4>vCard 转义</h4><p>ical.js 读回自写 vCard 的 FN 是「王\;小,明」：单值字段不该转义分号。改成只在复合字段 N 里转义，t1 加 1 项检查。</p></article><article class="card fail-card" data-reveal><span class="num">02</span><h4>页脚对比度</h4><p>导出页底部小字对比度 4.32，低于 4.5：axe 报 serious。改深颜色后 3 套版式都是 0。</p></article><article class="card fail-card" data-reveal><span class="num">03</span><h4>空链接报错</h4><p>t5 里主页面 axe 报 1 个 link-name：下载时临时插入的空链接。改成不挂到页面上。</p></article></div><h3 class="sub-h" data-reveal>交付流程三分支</h3><div class="flow-grid" data-stagger><article class="card flow-card flow-ok" data-reveal>
+<header><span class="tag lime">正常</span><span class="card-kicker">主路径</span></header>
+<ol class="flow-steps"><li><span>买家下单</span></li><li><span>填表生成</span></li><li><span>导出 HTML</span></li><li><span>自己部署或代部署</span></li><li><span>访客扫码</span></li><li><span>发邮件预约</span></li></ol></article><article class="card flow-card flow-warn" data-reveal>
+<header><span class="tag amber">超时</span><span class="card-kicker">超时兜底</span></header>
+<ol class="flow-steps"><li><span>代部署买家 48 小时没提供内容</span></li><li><span>提醒 1 次</span></li><li><span>72 小时后改为交付模板文件和图文步骤（建议值）</span></li></ol></article><article class="card flow-card flow-stop" data-reveal>
+<header><span class="tag red">人工退回</span><span class="card-kicker">边界退回</span></header>
+<ol class="flow-steps"><li><span>买家对版式不满意</span></li><li><span>在档位内的修改次数里改</span></li><li><span>超出次数转轻定制报价</span></li></ol></article></div><div class="card mech-card" data-reveal>
+<div><p class="eyebrow">最值得移植的机制</p><p class="mech-text">最值得移植：把二维码和 vCard 都做成内联内容，导出一个零外部请求的 HTML。来源是两处：LittleLink 的「一个静态文件就能上线」，加上 qrcode-generator 能逐格读出矩阵（isDark），所以二维码能写成 SVG 路径，不用图片、不用联网。测试时再用 jsQR 解回原文、用 ical.js 读回 vCard，确认导出的文件能被读回。</p></div>
+<div class="mech-chips"><span class="chip">内联二维码 SVG</span><span class="chip">内联 vCard</span><span class="chip">零外部请求</span></div>
+</div><h3 class="sub-h" data-reveal>20 张评分卡</h3><div class="repo-grid" data-stagger><article class="card repo-card is-top" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">01</span><h4><a href="https://github.com/sethcottle/littlelink" target="_blank" rel="noopener">sethcottle/littlelink</a></h4></div>
+<span class="repo-score">86<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="MIT">MIT · ★ 3,166 · 3c9162c · 2026-07-29</span></div>
+<div class="repo-bar" role="img" aria-label="业务 36/40，协同 27/30，追踪 14/20，许可 9/10"><div class="repo-fill" style="width:86%"><i class="seg s1" style="width:41.86%"></i><i class="seg s2" style="width:31.40%"></i><i class="seg s3" style="width:16.28%"></i><i class="seg s4" style="width:10.47%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 36</span><span>协同 27</span><span>追踪 14</span><span>许可 9</span></div>
+<p class="repo-desc">纯静态的 Linktree 替代：一个 HTML + CSS，改链接即可上线</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>本机克隆后跑 axe 和 375px 宽度对照</dd></div><div><dt>注意</dt><dd>品牌按钮配色对比度不足：axe 报 17 个 serious</dd></div></dl>
+</article><article class="card repo-card is-top" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">02</span><h4><a href="https://github.com/kazuhikoarase/qrcode-generator" target="_blank" rel="noopener">kazuhikoarase/qrcode-generator</a></h4></div>
+<span class="repo-score">84<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="MIT">MIT · ★ 2,399 · 83b7e8f · 2025-08-07</span></div>
+<div class="repo-bar" role="img" aria-label="业务 33/40，协同 28/30，追踪 16/20，许可 7/10"><div class="repo-fill" style="width:84%"><i class="seg s1" style="width:39.29%"></i><i class="seg s2" style="width:33.33%"></i><i class="seg s3" style="width:19.05%"></i><i class="seg s4" style="width:8.33%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 33</span><span>协同 28</span><span>追踪 16</span><span>许可 7</span></div>
+<p class="repo-desc">无依赖的二维码生成库，能逐格读出矩阵</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>生成器里的二维码就用它，输出内联 SVG</dd></div><div><dt>注意</dt><dd>默认按单字节处理字符串，中文要先转 UTF-8 字节</dd></div></dl>
+</article><article class="card repo-card is-top" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">03</span><h4><a href="https://github.com/enesser/vCards-js" target="_blank" rel="noopener">enesser/vCards-js</a></h4></div>
+<span class="repo-score">80<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="MIT">MIT · ★ 440 · 76cfc3e · 2026-06-22</span></div>
+<div class="repo-bar" role="img" aria-label="业务 32/40，协同 25/30，追踪 15/20，许可 8/10"><div class="repo-fill" style="width:80%"><i class="seg s1" style="width:40.00%"></i><i class="seg s2" style="width:31.25%"></i><i class="seg s3" style="width:18.75%"></i><i class="seg s4" style="width:10.00%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 32</span><span>协同 25</span><span>追踪 15</span><span>许可 8</span></div>
+<p class="repo-desc">Node 里生成 vCard 的库</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>和自写 vCard 对照，用 ical.js 互相解析</dd></div><div><dt>注意</dt><dd>Node 专用；会写入 REV 时间戳</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">04</span><h4><a href="https://github.com/kewisch/ical.js" target="_blank" rel="noopener">kewisch/ical.js</a></h4></div>
+<span class="repo-score">77<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="MPL-2.0">MPL-2.0 · ★ 1,189 · e6b2e61 · 2026-11-06</span></div>
+<div class="repo-bar" role="img" aria-label="业务 27/40，协同 24/30，追踪 17/20，许可 9/10"><div class="repo-fill" style="width:77%"><i class="seg s1" style="width:35.06%"></i><i class="seg s2" style="width:31.17%"></i><i class="seg s3" style="width:22.08%"></i><i class="seg s4" style="width:11.69%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 27</span><span>协同 24</span><span>追踪 17</span><span>许可 9</span></div>
+<p class="repo-desc">解析 iCalendar 和 vCard</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>当 vCard 的「裁判」：生成的文件能不能被读回原值</dd></div><div><dt>注意</dt><dd>MPL-2.0：改动库文件本身要公开改动</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">05</span><h4><a href="https://github.com/cozmo/jsQR" target="_blank" rel="noopener">cozmo/jsQR</a></h4></div>
+<span class="repo-score">72<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="Apache-2.0">Apache-2.0 · ★ 4,055 · 8e6a036 · 2021-08-25</span></div>
+<div class="repo-bar" role="img" aria-label="业务 25/40，协同 25/30，追踪 17/20，许可 5/10"><div class="repo-fill" style="width:72%"><i class="seg s1" style="width:34.72%"></i><i class="seg s2" style="width:34.72%"></i><i class="seg s3" style="width:23.61%"></i><i class="seg s4" style="width:6.94%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 25</span><span>协同 25</span><span>追踪 17</span><span>许可 5</span></div>
+<p class="repo-desc">纯 JS 二维码识别</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>测试里把生成的二维码解回原文</dd></div><div><dt>注意</dt><dd>最新提交在 2021 年</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">06</span><h4><a href="https://github.com/timothystewart6/littlelink-server" target="_blank" rel="noopener">timothystewart6/littlelink-server</a></h4></div>
+<span class="repo-score">72<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 1,161 · b4b4c4e · 2026-12-14</span></div>
+<div class="repo-bar" role="img" aria-label="业务 31/40，协同 20/30，追踪 12/20，许可 9/10"><div class="repo-fill" style="width:72%"><i class="seg s1" style="width:43.06%"></i><i class="seg s2" style="width:27.78%"></i><i class="seg s3" style="width:16.67%"></i><i class="seg s4" style="width:12.50%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 31</span><span>协同 20</span><span>追踪 12</span><span>许可 9</span></div>
+<p class="repo-desc">LittleLink 的 Docker 版，用环境变量配置</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>参考：用配置生成页面</dd></div><div><dt>注意</dt><dd>要跑服务器，和「单文件」目标相反</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">07</span><h4><a href="https://github.com/dequelabs/axe-core" target="_blank" rel="noopener">dequelabs/axe-core</a></h4></div>
+<span class="repo-score">72<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="MPL-2.0">MPL-2.0 · ★ 8,031 · 2c38c3e · 2026-12-15</span></div>
+<div class="repo-bar" role="img" aria-label="业务 18/40，协同 25/30，追踪 19/20，许可 10/10"><div class="repo-fill" style="width:72%"><i class="seg s1" style="width:25.00%"></i><i class="seg s2" style="width:34.72%"></i><i class="seg s3" style="width:26.39%"></i><i class="seg s4" style="width:13.89%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 18</span><span>协同 25</span><span>追踪 19</span><span>许可 10</span></div>
+<p class="repo-desc">可访问性自动检查引擎</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>#verify 里扫主页面和导出页</dd></div><div><dt>注意</dt><dd>只能查出部分可访问性问题</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">08</span><h4><a href="https://github.com/nayuki/QR-Code-generator" target="_blank" rel="noopener">nayuki/QR-Code-generator</a></h4></div>
+<span class="repo-score">71<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT（README 内文；API 未识别）">MIT · ★ 6,866 · 9a217d4 · 2026-11-03</span></div>
+<div class="repo-bar" role="img" aria-label="业务 28/40，协同 24/30，追踪 12/20，许可 7/10"><div class="repo-fill" style="width:71%"><i class="seg s1" style="width:39.44%"></i><i class="seg s2" style="width:33.80%"></i><i class="seg s3" style="width:16.90%"></i><i class="seg s4" style="width:9.86%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 28</span><span>协同 24</span><span>追踪 12</span><span>许可 7</span></div>
+<p class="repo-desc">多语言二维码库，代码注重可读</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>qrcode-generator 的备选</dd></div><div><dt>注意</dt><dd>JS 版是 TypeScript 源码，要自己编译</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">09</span><h4><a href="https://github.com/microsoft/playwright" target="_blank" rel="noopener">microsoft/playwright</a></h4></div>
+<span class="repo-score">70<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag lime">实测通过</span><span class="repo-meta" title="Apache-2.0">Apache-2.0 · ★ 102,689 · d4b2d94 · 2026-12-17</span></div>
+<div class="repo-bar" role="img" aria-label="业务 15/40，协同 25/30，追踪 20/20，许可 10/10"><div class="repo-fill" style="width:70%"><i class="seg s1" style="width:21.43%"></i><i class="seg s2" style="width:35.71%"></i><i class="seg s3" style="width:28.57%"></i><i class="seg s4" style="width:14.29%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 15</span><span>协同 25</span><span>追踪 20</span><span>许可 10</span></div>
+<p class="repo-desc">浏览器自动化</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>t2、t5 用 playwright-core 驱动 Chromium</dd></div><div><dt>注意</dt><dd>需要下载浏览器</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">10</span><h4><a href="https://github.com/soldair/node-qrcode" target="_blank" rel="noopener">soldair/node-qrcode</a></h4></div>
+<span class="repo-score">66<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 8,197 · 3848ed2 · 2024-08-06</span></div>
+<div class="repo-bar" role="img" aria-label="业务 27/40，协同 22/30，追踪 12/20，许可 5/10"><div class="repo-fill" style="width:66%"><i class="seg s1" style="width:40.91%"></i><i class="seg s2" style="width:33.33%"></i><i class="seg s3" style="width:18.18%"></i><i class="seg s4" style="width:7.58%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 27</span><span>协同 22</span><span>追踪 12</span><span>许可 5</span></div>
+<p class="repo-desc">Node / 浏览器二维码库，带命令行</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>批量出二维码图片时可用</dd></div><div><dt>注意</dt><dd>需要打包才能在浏览器单文件使用</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">11</span><h4><a href="https://github.com/LinkStackOrg/LinkStack" target="_blank" rel="noopener">LinkStackOrg/LinkStack</a></h4></div>
+<span class="repo-score">64<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="AGPL-3.0">AGPL-3.0 · ★ 3,991 · 35d8205 · 2026-10-22</span></div>
+<div class="repo-bar" role="img" aria-label="业务 30/40，协同 15/30，追踪 12/20，许可 7/10"><div class="repo-fill" style="width:64%"><i class="seg s1" style="width:46.88%"></i><i class="seg s2" style="width:23.44%"></i><i class="seg s3" style="width:18.75%"></i><i class="seg s4" style="width:10.94%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 30</span><span>协同 15</span><span>追踪 12</span><span>许可 7</span></div>
+<p class="repo-desc">自托管的链接主页系统，带后台</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>参考它的模块和主题设置</dd></div><div><dt>注意</dt><dd>PHP 服务器 + AGPL，不适合卖单文件</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">12</span><h4><a href="https://github.com/calcom/cal.com" target="_blank" rel="noopener">calcom/cal.com</a></h4></div>
+<span class="repo-score">63<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT（API 读数）">MIT · ★ 50,909 · ae027bb · 2026-11-14</span></div>
+<div class="repo-bar" role="img" aria-label="业务 30/40，协同 12/30，追踪 12/20，许可 9/10"><div class="repo-fill" style="width:63%"><i class="seg s1" style="width:47.62%"></i><i class="seg s2" style="width:19.05%"></i><i class="seg s3" style="width:19.05%"></i><i class="seg s4" style="width:14.29%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 30</span><span>协同 12</span><span>追踪 12</span><span>许可 9</span></div>
+<p class="repo-desc">开源预约排期基础设施</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>买家已有预约链接时，用「外部预约链接」接过去</dd></div><div><dt>注意</dt><dd>自托管很重；仓库名和许可以 API 读数为准，未逐文件核对</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">13</span><h4><a href="https://github.com/schedule-x/schedule-x" target="_blank" rel="noopener">schedule-x/schedule-x</a></h4></div>
+<span class="repo-score">59<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 2,623 · e21b2c2 · 2026-11-25</span></div>
+<div class="repo-bar" role="img" aria-label="业务 20/40，协同 20/30，追踪 10/20，许可 9/10"><div class="repo-fill" style="width:59%"><i class="seg s1" style="width:33.90%"></i><i class="seg s2" style="width:33.90%"></i><i class="seg s3" style="width:16.95%"></i><i class="seg s4" style="width:15.25%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 20</span><span>协同 20</span><span>追踪 10</span><span>许可 9</span></div>
+<p class="repo-desc">现代 JS 日历组件</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>以后做「可选时段」视图时参考</dd></div><div><dt>注意</dt><dd>日历视图对一页名片偏重</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">14</span><h4><a href="https://github.com/lukevella/rallly" target="_blank" rel="noopener">lukevella/rallly</a></h4></div>
+<span class="repo-score">58<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="AGPL-3.0">AGPL-3.0 · ★ 5,409 · 9ed3730 · 2026-12-17</span></div>
+<div class="repo-bar" role="img" aria-label="业务 26/40，协同 12/30，追踪 12/20，许可 8/10"><div class="repo-fill" style="width:58%"><i class="seg s1" style="width:44.83%"></i><i class="seg s2" style="width:20.69%"></i><i class="seg s3" style="width:20.69%"></i><i class="seg s4" style="width:13.79%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 26</span><span>协同 12</span><span>追踪 12</span><span>许可 8</span></div>
+<p class="repo-desc">开源约时间投票</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>多人约时间的参考</dd></div><div><dt>注意</dt><dd>AGPL；要服务器</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">15</span><h4><a href="https://github.com/gurusabarish/hugo-profile" target="_blank" rel="noopener">gurusabarish/hugo-profile</a></h4></div>
+<span class="repo-score">58<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 1,093 · 5fc40a9 · 2026-10-12</span></div>
+<div class="repo-bar" role="img" aria-label="业务 24/40，协同 18/30，追踪 8/20，许可 8/10"><div class="repo-fill" style="width:58%"><i class="seg s1" style="width:41.38%"></i><i class="seg s2" style="width:31.03%"></i><i class="seg s3" style="width:13.79%"></i><i class="seg s4" style="width:13.79%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 24</span><span>协同 18</span><span>追踪 8</span><span>许可 8</span></div>
+<p class="repo-desc">Hugo 个人主页主题</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>模块顺序参考</dd></div><div><dt>注意</dt><dd>需要 Hugo 构建</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">16</span><h4><a href="https://github.com/alextselegidis/easyappointments" target="_blank" rel="noopener">alextselegidis/easyappointments</a></h4></div>
+<span class="repo-score">57<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="GPL-3.0">GPL-3.0 · ★ 4,548 · b81e68d · 2026-11-14</span></div>
+<div class="repo-bar" role="img" aria-label="业务 28/40，协同 10/30，追踪 12/20，许可 7/10"><div class="repo-fill" style="width:57%"><i class="seg s1" style="width:49.12%"></i><i class="seg s2" style="width:17.54%"></i><i class="seg s3" style="width:21.05%"></i><i class="seg s4" style="width:12.28%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 28</span><span>协同 10</span><span>追踪 12</span><span>许可 7</span></div>
+<p class="repo-desc">自托管预约系统</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>服务、时长、员工的数据结构可参考</dd></div><div><dt>注意</dt><dd>PHP + 数据库；GPL</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">17</span><h4><a href="https://github.com/fullcalendar/fullcalendar" target="_blank" rel="noopener">fullcalendar/fullcalendar</a></h4></div>
+<span class="repo-score">57<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 20,840 · 4c1aa07 · 2026-11-13</span></div>
+<div class="repo-bar" role="img" aria-label="业务 18/40，协同 20/30，追踪 10/20，许可 9/10"><div class="repo-fill" style="width:57%"><i class="seg s1" style="width:31.58%"></i><i class="seg s2" style="width:35.09%"></i><i class="seg s3" style="width:17.54%"></i><i class="seg s4" style="width:15.79%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 18</span><span>协同 20</span><span>追踪 10</span><span>许可 9</span></div>
+<p class="repo-desc">成熟的日历组件</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>同 schedule-x，备选</dd></div><div><dt>注意</dt><dd>体积大</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">18</span><h4><a href="https://github.com/RyanFitzgerald/devportfolio" target="_blank" rel="noopener">RyanFitzgerald/devportfolio</a></h4></div>
+<span class="repo-score">55<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 5,009 · 852d650 · 2025-07-27</span></div>
+<div class="repo-bar" role="img" aria-label="业务 22/40，协同 18/30，追踪 8/20，许可 7/10"><div class="repo-fill" style="width:55%"><i class="seg s1" style="width:40.00%"></i><i class="seg s2" style="width:32.73%"></i><i class="seg s3" style="width:14.55%"></i><i class="seg s4" style="width:12.73%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 22</span><span>协同 18</span><span>追踪 8</span><span>许可 7</span></div>
+<p class="repo-desc">Astro + Tailwind 的极简作品集</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>02 方向更适用</dd></div><div><dt>注意</dt><dd>需要构建；偏程序员</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">19</span><h4><a href="https://github.com/jeroendesloovere/vcard" target="_blank" rel="noopener">jeroendesloovere/vcard</a></h4></div>
+<span class="repo-score">52<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="MIT">MIT · ★ 518 · d6533a1 · 2026-03-30</span></div>
+<div class="repo-bar" role="img" aria-label="业务 20/40，协同 14/30，追踪 10/20，许可 8/10"><div class="repo-fill" style="width:52%"><i class="seg s1" style="width:38.46%"></i><i class="seg s2" style="width:26.92%"></i><i class="seg s3" style="width:19.23%"></i><i class="seg s4" style="width:15.38%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 20</span><span>协同 14</span><span>追踪 10</span><span>许可 8</span></div>
+<p class="repo-desc">PHP 的 vCard 生成和解析</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>以后有服务器端时可用</dd></div><div><dt>注意</dt><dd>PHP</dd></div></dl>
+</article><article class="card repo-card" data-reveal>
+<header class="repo-top">
+<div class="repo-id"><span class="repo-rank">20</span><h4><a href="https://github.com/simple-icons/simple-icons" target="_blank" rel="noopener">simple-icons/simple-icons</a></h4></div>
+<span class="repo-score">50<small>/100</small></span>
+</header>
+<div class="repo-tags"><span class="tag ">源码或文档可见</span><span class="repo-meta" title="CC0-1.0">CC0-1.0 · ★ 26,369 · e435c5f · 2026-12-14</span></div>
+<div class="repo-bar" role="img" aria-label="业务 15/40，协同 20/30，追踪 6/20，许可 9/10"><div class="repo-fill" style="width:50%"><i class="seg s1" style="width:30.00%"></i><i class="seg s2" style="width:40.00%"></i><i class="seg s3" style="width:12.00%"></i><i class="seg s4" style="width:18.00%"></i></div></div>
+<div class="repo-dims" aria-hidden="true"><span>业务 15</span><span>协同 20</span><span>追踪 6</span><span>许可 9</span></div>
+<p class="repo-desc">品牌图标 SVG 合集</p>
+<dl class="repo-notes"><div><dt>用法</dt><dd>社交链接图标</dd></div><div><dt>注意</dt><dd>图标是 CC0，但品牌商标使用另有规则</dd></div></dl>
+</article></div><details class="excluded card" data-reveal><summary><span>没有纳入的 8 个仓库</span><span class="details-hint">点开看原因</span></summary><ul class="excluded-list"><li><span class="mono">EddieHubCommunity/BioDrop</span><span>仓库已归档，最新提交 2024-07-01</span></li><li><span class="mono">picocss/pico</span><span>API 显示已归档</span></li><li><span class="mono">davidshimjs/qrcodejs</span><span>最新提交在 2015 年</span></li><li><span class="mono">LinkStackOrg/linkstack-docker</span><span>和 LinkStack 重复</span></li><li><span class="mono">nextcloud/calendar</span><span>依赖 Nextcloud</span></li><li><span class="mono">ixartz/Astro-boilerplate</span><span>API 未识别许可证，未逐文件核对</span></li><li><span class="mono">zpao/qrcode.react</span><span>React 组件；API 许可读数为 NOASSERTION</span></li><li><span class="mono">zackha/linkfree、adamghill/littlelink-server</span><span>连接器无法读取，未核验，不纳入</span></li></ul></details></div></section>
+<section id="principles" class="section" aria-labelledby="h-principles"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 04</span><span class="eyebrow-sep" aria-hidden="true"></span><span>FIRST PRINCIPLES</span></p><h2 id="h-principles">第一性原理 7 问</h2><p class="sec-sub">每个问题都指向同一件事：访客能不能在 10 秒内知道做什么、多少钱、怎么约。</p></header><div class="p-grid" data-stagger><article class="card p-card is-lead" data-reveal><span class="num">01</span><h3>访客打开这一页，最终要完成什么？</h3><p>知道「你做什么、多少钱、怎么约」，然后发起预约。其他都是装饰。</p></article><article class="card p-card" data-reveal><span class="num">02</span><h3>最小可交付是什么？</h3><p>一个 HTML 文件：不依赖外部字体、脚本、图片，放到任何静态托管都能打开。</p></article><article class="card p-card" data-reveal><span class="num">03</span><h3>哪些东西必须由买家自己决定？</h3><p>公开哪些联系方式、价格、域名和托管。生成器只给默认值和提示。</p></article><article class="card p-card" data-reveal><span class="num">04</span><h3>什么会让买家后悔买？</h3><p>部署不会、页面里泄露了手机号、和免费的差不多。分别对应：代部署、默认隐藏 + 提示、服务结构化。</p></article><article class="card p-card" data-reveal><span class="num">05</span><h3>哪些环节可以完全自动？</h3><p>生成、导出、二维码、vCard、检查；部署和文案仍要人（推断）。</p></article><article class="card p-card" data-reveal><span class="num">06</span><h3>怎么证明它能用？</h3><p>导出的二维码能解回原文、vCard 能被 ical.js 读回、axe 无严重问题、375px 不溢出。都在 #verify。</p></article><article class="card p-card" data-reveal><span class="num">07</span><h3>怎么证明有人买？</h3><p>还没法证明：没有任何成交样本。只能靠 7 天验证。</p></article></div><div class="callout lime" data-reveal><span class="tag lime">结论与行动</span><p class="callout-lead">做，但把它当引流款和 02 的附赠页。</p><p class="callout-acts"><strong>行动：</strong>① 你确认首发人群和价格；② 我按 D2–D3 补 2 个虚构人设和上架草稿；③ 你本人上架，7 天后按成功线 / 止损线决定。</p></div></div></section>
+<section id="benchmark" class="section alt" aria-labelledby="h-benchmark"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 05</span><span class="eyebrow-sep" aria-hidden="true"></span><span>BENCHMARK</span></p><h2 id="h-benchmark">全球坐标：同类产品与设计参考</h2><p class="sec-sub">这一节回答两个问题：同类产品在全球做到哪一步？这次改版的视觉与动效参考了哪些公开规范？产品数据来自公开报道、第三方统计与 GitHub，未独立复核，只作定位参考。</p></header><div class="sub-head" data-reveal><h3 class="sub-h">A · 全球同类产品</h3><span class="sub-note">公开报道与第三方统计，未独立复核</span></div><div class="grid-3 product-grid" data-stagger><article class="card product-card" data-reveal>
+<header><h4><a href="https://linktr.ee" target="_blank" rel="noopener">Linktree <svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></h4><span class="tag ">链接聚合</span></header>
+<p class="product-stat">约 80% link-in-bio 份额 · 7000 万+ 用户</p>
+<p class="product-take">免费链接列表的默认答案。23 不抢入口，收费放在「服务 + 报价 + 预约」的结构化与代部署。</p>
+<p class="product-note">第三方统计与公开报道，未独立复核</p>
+</article><article class="card product-card" data-reveal>
+<header><h4>Bento</h4><span class="tag red">Bento 网格个人页</span></header>
+<p class="product-stat">2024 被 Linktree 收购 · 2026-02-13 关停</p>
+<p class="product-take">平台依赖是真实风险。导出单文件 HTML 可以搬走，是可迁移性卖点。</p>
+<p class="product-note">关停后页面与数据被删除</p>
+</article><article class="card product-card" data-reveal>
+<header><h4><a href="https://carrd.co" target="_blank" rel="noopener">Carrd <svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></h4><span class="tag blue">一页式建站</span></header>
+<p class="product-stat">Pro 约 $9–49 / 年 · 0.7% 份额</p>
+<p class="product-take">低价一页建站的天花板明显：模板单独卖很难溢价，代部署和文案才是收费点。</p>
+<p class="product-note">公开定价与第三方统计，未独立复核</p>
+</article><article class="card product-card" data-reveal>
+<header><h4><a href="https://github.com/calcom/cal.com" target="_blank" rel="noopener">Cal.com <svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></h4><span class="tag ">开源预约排期</span></header>
+<p class="product-stat">GitHub 5 万+ star（见 No.03）</p>
+<p class="product-take">需要完整排期就用它；23 只做「发起预约」，用外部链接接过去。</p>
+<p class="product-note">GitHub API 读数 2026-12-17</p>
+</article><article class="card product-card" data-reveal>
+<header><h4><a href="https://beacons.ai" target="_blank" rel="noopener">Beacons <svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></h4><span class="tag ">创作者商业主页</span></header>
+<p class="product-stat">链接 + 商店 + 邮件打包</p>
+<p class="product-take">个人主页在往「经营入口」走；个人阶段不做支付与交易，守住边界。</p>
+<p class="product-note">公开产品信息</p>
+</article><article class="card product-card" data-reveal>
+<header><h4><a href="https://www.notion.com/product/sites" target="_blank" rel="noopener">Notion Sites <svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a></h4><span class="tag ">文档转公开页</span></header>
+<p class="product-stat">非技术用户留在熟悉工具里</p>
+<p class="product-take">代部署的价值高于模板文件本身：帮买家把内容填好、发布好。</p>
+<p class="product-note">公开产品信息</p>
+</article></div><div class="sub-head" data-reveal><h3 class="sub-h">B · 设计规范与组件参考</h3><span class="sub-note">GitHub 开源生态 + Apple HIG</span></div><div class="grid-4 ref-grid" data-stagger><a class="card ref-card" href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank" rel="noopener" data-reveal>
+<header><h4>Apple HIG</h4><span class="tag">规范</span></header>
+<p>清晰、克制、留白；44px 最小点击区；层级靠字号与间距，不靠堆装饰。</p>
+<span class="ref-link">Apple HIG <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/primer" target="_blank" rel="noopener" data-reveal>
+<header><h4>GitHub Primer</h4><span class="tag">设计系统</span></header>
+<p>语义化 token、焦点环和状态色；深色主题先定对比度再定色相。</p>
+<span class="ref-link">github.com/primer <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/shadcn-ui/ui" target="_blank" rel="noopener" data-reveal>
+<header><h4>shadcn/ui</h4><span class="tag">组件</span></header>
+<p>可组合、可读源码的组件写法；hover / active / disabled 状态写全。</p>
+<span class="ref-link">github.com/shadcn-ui/ui <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/radix-ui/primitives" target="_blank" rel="noopener" data-reveal>
+<header><h4>Radix Primitives</h4><span class="tag">无样式组件</span></header>
+<p>键盘、焦点与 ARIA 先于样式；分段控件与开关用原生输入承载。</p>
+<span class="ref-link">github.com/radix-ui/primitives <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/motiondivision/motion" target="_blank" rel="noopener" data-reveal>
+<header><h4>Motion</h4><span class="tag">动效</span></header>
+<p>只动 transform / opacity；入场快、收尾慢；退出比进入更快。</p>
+<span class="ref-link">github.com/motiondivision/motion <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/vercel/geist-font" target="_blank" rel="noopener" data-reveal>
+<header><h4>Vercel Geist</h4><span class="tag">字体与系统</span></header>
+<p>等宽数字、紧凑标题字距、低饱和中性色；细节靠 1px 边线和小字。</p>
+<span class="ref-link">github.com/vercel/geist-font <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/material-components" target="_blank" rel="noopener" data-reveal>
+<header><h4>Material 3</h4><span class="tag">规范</span></header>
+<p>动效时长与缓动分级（短 / 中 / 长），滚动驱动用线性。</p>
+<span class="ref-link">github.com/material-components <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a><a class="card ref-card" href="https://github.com/Shopify/polaris" target="_blank" rel="noopener" data-reveal>
+<header><h4>Shopify Polaris</h4><span class="tag">设计系统</span></header>
+<p>内容优先的卡片密度、清晰的操作主次、可访问性写进组件默认值。</p>
+<span class="ref-link">github.com/Shopify/polaris <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></span>
+</a></div><p class="more-refs" data-reveal><span>还参考</span><span class="chip sm">Fluent 2</span><span class="chip sm">Carbon</span><span class="chip sm">Spectrum</span><span class="chip sm">Atlassian Design System</span><span class="chip sm">Chakra UI</span><span class="chip sm">MUI Base UI</span><span class="chip sm">Headless UI</span><span class="chip sm">Tailwind CSS</span><span class="chip sm">Storybook</span><span class="chip sm">Style Dictionary</span></p><div class="sub-head" data-reveal><h3 class="sub-h">C · 这次包装的规则</h3><span class="sub-note">视觉 / 信息 / 动效 / 去 AI 味</span></div><div class="grid-4 rule-grid" data-stagger><article class="card rule-card" data-reveal><span class="rule-num">01</span><h4>视觉</h4><p>深色 Keynote 舞台 + 24px 圆角 Bento 卡 + 系统字体（SF Pro / PingFang SC，零外链字体）+ 大标题紧字距 + 等宽数字。</p></article><article class="card rule-card" data-reveal><span class="rule-num">02</span><h4>信息</h4><p>一屏一事；数字先行；表格改成可扫的卡片、条形图、时间线与流程；推断与建议值显式标注。</p></article><article class="card rule-card" data-reveal><span class="rule-num">03</span><h4>动效</h4><p>只做反馈与入场，不做装饰；悬停 ≤ 180ms，按压 120ms；入场 420–700ms 且只播一次；尊重 prefers-reduced-motion。</p></article><article class="card rule-card" data-reveal><span class="rule-num">04</span><h4>去 AI 味</h4><p>无外链字体、无 emoji、无紫色渐变堆叠、无装饰大图替代真实界面、不写无法验证的断言、组件的每个状态都写全。</p></article></div><div class="card motion-card" data-reveal><header><h4>动效 token</h4><p>只动 transform / opacity；缓动写入 CSS 变量；<code>prefers-reduced-motion</code> 下直接显示终态。</p></header>
+<div class="tw"><table class="data-table motion"><thead><tr><th>时长</th><th>用在哪</th><th>缓动</th></tr></thead><tbody><tr><td class="mono accent">120ms</td><td>按钮按压、开关切换</td><td><code>cubic-bezier(0.4, 0, 0.2, 1)</code></td></tr><tr><td class="mono accent">180ms</td><td>悬停抬升、分段控件</td><td><code>cubic-bezier(0.4, 0, 0.2, 1)</code></td></tr><tr><td class="mono accent">280ms</td><td>卡片边框、状态切换</td><td><code>cubic-bezier(0.4, 0, 0.2, 1)</code></td></tr><tr><td class="mono accent">420–700ms</td><td>滚动入场（一次性，位移 12px）</td><td><code>cubic-bezier(0.16, 1, 0.3, 1)</code></td></tr></tbody></table></div></div></div></section>
+<section id="scale" class="section" aria-labelledby="h-scale"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 06</span><span class="eyebrow-sep" aria-hidden="true"></span><span>SCALE ×100</span></p><h2 id="h-scale">规模放大 100 倍：不改代码会先坏在哪</h2><p class="sec-sub">只做分析，代码没有改动。</p></header><div class="scale-list" data-stagger><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>买家多 100 倍（每天几十单）</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>代部署全靠人工，先崩的是交付时间；生成器本身是静态页，不受影响</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>把代部署拆成「买家填表 → 自动生成 → 人工只做发布」</p></div>
+</article><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>版式多 100 倍</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>CSS 写在一个对象里，几百套版式会互相覆盖，测试只覆盖 3 套</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>版式改成独立文件，每套跑同样的 axe 和溢出检查</p></div>
+</article><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>导出页访问量多 100 倍</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>导出页是纯静态，托管平台扛得住（推断）；先遇到的是免费额度</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>部署说明里写清各平台额度，由买家选</p></div>
+</article><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>内容长 100 倍（介绍、服务很长）</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>二维码只编码发布网址，不受内容长度影响；先坏的是预览：iframe 固定 560px 高，长内容要在框里滚动，买家看不到整页（推断）</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>以后加「全屏预览」；二维码维持只放网址（t2：1504 字节已到版本 32，太密不适合印刷）</p></div>
+</article><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>行业多 100 倍</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>示例数据和提示文案写死在一套里</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>行业词表和示例单独成 JSON</p></div>
+</article><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>语言多 100 倍</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>界面和导出页文案都是中文写死</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>先不做；有需求再抽出文案表</p></div>
+</article><article class="card scale-row" data-reveal>
+<div class="scale-what"><span class="x100">×100</span><h3>盗版 100 倍</h3></div>
+<div class="scale-cell scale-fail"><span class="mini-label">先坏在哪</span><p>单文件 HTML 极易被转卖，代码层无法防</p></div>
+<div class="scale-cell scale-fix"><span class="mini-label">以后怎么改</span><p>不靠代码防盗，靠代部署和更新服务</p></div>
+</article></div></div></section>
+<section id="risks" class="section alt" aria-labelledby="h-risks"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 07</span><span class="eyebrow-sep" aria-hidden="true"></span><span>RED TEAM</span></p><h2 id="h-risks">20 项风险，对照 HMI 求职主线</h2><p class="sec-sub">按与主线的关系筛选，先看会直接抢时间、影响叙事和隐私的项。</p></header><div class="risk-toolbar" data-reveal><div class="filters" role="group" aria-label="按与 HMI 主线的关系筛选"><button type="button" class="filter is-active" data-filter="all" aria-pressed="true">全部 <span>20</span></button><button type="button" class="filter" data-filter="冲突" aria-pressed="false">冲突 <span>2</span></button><button type="button" class="filter" data-filter="强相关" aria-pressed="false">强相关 <span>1</span></button><button type="button" class="filter" data-filter="相关" aria-pressed="false">相关 <span>5</span></button><button type="button" class="filter" data-filter="间接" aria-pressed="false">间接 <span>2</span></button><button type="button" class="filter" data-filter="无关主线" aria-pressed="false">无关主线 <span>10</span></button></div><p class="filter-status" id="riskCount" role="status" aria-live="polite">显示 20 / 20 项</p></div><div class="risk-grid" id="riskGrid" data-stagger><article class="card risk-card" data-rel="冲突" data-reveal>
+<header><span class="risk-num">01</span><h3>和 HMI 主线抢时间</h3><span class="rel-tag rel-conflict">直接冲突</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>每周投入超过 4 小时就影响作品集进度</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>直接冲突：时间是主线最稀缺的资源</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>设上限：7 天验证后不达成功线即停</p></div>
+</article><article class="card risk-card" data-rel="冲突" data-reveal>
+<header><span class="risk-num">02</span><h3>作品集里出现「建站副业」</h3><span class="rel-tag rel-conflict">冲突</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>面试官可能质疑专注度（推断）</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>冲突：要控制作品集叙事</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>作品集只讲生成器的交互和可访问性，不讲卖货</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">03</span><h3>同类免费开源</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>LittleLink 等 MIT 免费</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>收费只放在代部署和文案</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">04</span><h3>没有成交样本</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>所有价格都是建议值</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>7 天验证，按止损线退出</p></div>
+</article><article class="card risk-card" data-rel="间接" data-reveal>
+<header><span class="risk-num">05</span><h3>买家不会部署</h3><span class="rel-tag rel-indirect">间接</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>退款、差评</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>间接：练「给非专业用户写步骤」，和座舱新手引导同类</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>图文步骤 + 代部署档</p></div>
+</article><article class="card risk-card" data-rel="相关" data-reveal>
+<header><span class="risk-num">06</span><h3>页面泄露买家手机号</h3><span class="rel-tag rel-related">相关</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>骚扰、诈骗</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>相关：隐私默认值也是座舱设计的考点</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>默认不公开，勾选才出现并提示</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">07</span><h3>示例人物被当成真人</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>误导</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>所有示例标「虚构」，导出页底部带标记</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">08</span><h3>买家上传侵权图片</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>版权纠纷</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>生成器不处理图片；售后条款写明</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">09</span><h3>平台规则变动</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>虚拟商品、站外链接被限（未核实）</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>你本人确认规则后再上架</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">10</span><h3>国内访问 GitHub Pages 不稳定</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>访客打不开（推断）</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>说明里列国内托管 + 备案选项，由买家决定</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">11</span><h3>备案和域名费用纠纷</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>买家以为全包</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>上架页写清哪些费用由买家承担</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">12</span><h3>预约邮件进垃圾箱</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>错过客户</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>提醒买家用常用邮箱，自测一次</p></div>
+</article><article class="card risk-card" data-rel="相关" data-reveal>
+<header><span class="risk-num">13</span><h3>表单示例被当成真表单</h3><span class="rel-tag rel-related">相关</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>访客以为提交了</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>相关：「看起来能点但不能点」的状态设计，座舱里同样要处理</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>按钮禁用并写明「示例，不提交」</p></div>
+</article><article class="card risk-card" data-rel="相关" data-reveal>
+<header><span class="risk-num">14</span><h3>二维码太密扫不出</h3><span class="rel-tag rel-related">相关</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>现场扫码失败</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>相关：扫码距离和尺寸，和车内屏幕的可读距离是同一类问题</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>二维码默认只放网址；长内容测到 1500 字节仍能解码，但打印要够大</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">15</span><h3>vCard 在某些手机上乱码</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>联系人名字错</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>只用 ical.js 验证过；iOS / 安卓真机未测，标受限</p></div>
+</article><article class="card risk-card" data-rel="强相关" data-reveal>
+<header><span class="risk-num">16</span><h3>可访问性被忽视</h3><span class="rel-tag rel-strong">强相关</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>老人或读屏用户用不了</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>强相关：车企越来越看重可访问性（推断）</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>axe 检查 + 对比度修正</p></div>
+</article><article class="card risk-card" data-rel="无关主线" data-reveal>
+<header><span class="risk-num">17</span><h3>售后无限修改</h3><span class="rel-tag rel-none">无关主线</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>时间失控</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>无关主线</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>修改次数写进档位</p></div>
+</article><article class="card risk-card" data-rel="相关" data-reveal>
+<header><span class="risk-num">18</span><h3>和 02 作品集方向重复</h3><span class="rel-tag rel-related">相关</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>两个产品互相吃单</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>相关：和 02 作品集方向分工</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>23 只做一页接单名片，可做 02 附赠</p></div>
+</article><article class="card risk-card" data-rel="相关" data-reveal>
+<header><span class="risk-num">19</span><h3>AI 生成配图被当作真实作品</h3><span class="rel-tag rel-related">相关</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>可信度问题</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>相关：作品集里 AI 图必须标注</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>三张图都标「AI 生成」，只做氛围图</p></div>
+</article><article class="card risk-card" data-rel="间接" data-reveal>
+<header><span class="risk-num">20</span><h3>长期维护成本</h3><span class="rel-tag rel-indirect">间接</span></header>
+<p class="risk-conseq"><span class="mini-label">后果</span>浏览器或平台变化后要改</p>
+<p class="risk-hmi"><span class="mini-label">对 HMI 主线</span>间接：单文件思路也适合做面试 Demo</p>
+<div class="risk-fix"><span class="mini-label">处理</span><p>单文件、无依赖，维护面最小</p></div>
+</article></div></div></section>
+<section id="models" class="section" aria-labelledby="h-models"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 08</span><span class="eyebrow-sep" aria-hidden="true"></span><span>MENTAL MODELS</span></p><h2 id="h-models">20 个思维模型</h2><p class="sec-sub">每个模型只用一句话说清它在方向 23 里怎么落地。</p></header><div class="model-grid" data-stagger><article class="card model-item" data-reveal><span class="model-num">01</span><div><h3>第一性原理</h3><p>页面只为「知道做什么、多少钱、怎么约」服务</p></div></article><article class="card model-item" data-reveal><span class="model-num">02</span><div><h3>最小可行产品</h3><p>一个 HTML 文件 + 生成器就是全部 MVP</p></div></article><article class="card model-item" data-reveal><span class="model-num">03</span><div><h3>默认值效应</h3><p>电话、微信默认不公开；大多数人不会去改默认值</p></div></article><article class="card model-item" data-reveal><span class="model-num">04</span><div><h3>漏斗</h3><p>曝光 → 打开 → 预约 → 成交，每层分开记数</p></div></article><article class="card model-item" data-reveal><span class="model-num">05</span><div><h3>机会成本</h3><p>每小时花在这里，就少一小时做 HMI 作品集</p></div></article><article class="card model-item" data-reveal><span class="model-num">06</span><div><h3>止损线</h3><p>提前写好退出条件，避免沉没成本</p></div></article><article class="card model-item" data-reveal><span class="model-num">07</span><div><h3>杠铃策略</h3><p>一端是零成本模板，另一端是高价代部署，中间不做</p></div></article><article class="card model-item" data-reveal><span class="model-num">08</span><div><h3>长尾</h3><p>行业词表 + 示例数据，每个细分就是一个 SKU（推断）</p></div></article><article class="card model-item" data-reveal><span class="model-num">09</span><div><h3>护城河</h3><p>代码没有护城河；服务速度和文案能力才有</p></div></article><article class="card model-item" data-reveal><span class="model-num">10</span><div><h3>反向思考</h3><p>先列「买家为什么会后悔」，再设计功能</p></div></article><article class="card model-item" data-reveal><span class="model-num">11</span><div><h3>二阶效应</h3><p>公开手机号带来骚扰，骚扰带来差评</p></div></article><article class="card model-item" data-reveal><span class="model-num">12</span><div><h3>帕累托</h3><p>服务与报价这一块决定大部分转化（推断）</p></div></article><article class="card model-item" data-reveal><span class="model-num">13</span><div><h3>约束理论</h3><p>瓶颈在代部署的人工，不在生成器</p></div></article><article class="card model-item" data-reveal><span class="model-num">14</span><div><h3>可逆与不可逆</h3><p>上架、公开联系方式是不可逆动作，必须你本人确认</p></div></article><article class="card model-item" data-reveal><span class="model-num">15</span><div><h3>能力圈</h3><p>交互和信息层级是你的强项；支付和合规不是，所以不做</p></div></article><article class="card model-item" data-reveal><span class="model-num">16</span><div><h3>复利</h3><p>生成器、检查脚本、版式可在 02、HMI Demo 里复用</p></div></article><article class="card model-item" data-reveal><span class="model-num">17</span><div><h3>奥卡姆剃刀</h3><p>能用 mailto 解决的预约，就不接日历系统</p></div></article><article class="card model-item" data-reveal><span class="model-num">18</span><div><h3>证据分级</h3><p>已知证据、推断、建议值分开写</p></div></article><article class="card model-item" data-reveal><span class="model-num">19</span><div><h3>红队</h3><p>测试里故意喂手机号、详细地址、javascript: 链接</p></div></article><article class="card model-item" data-reveal><span class="model-num">20</span><div><h3>回归测试</h3><p>每次改版式都重跑 t1、t2、t5</p></div></article></div><h3 class="sub-h" data-reveal>补充模型</h3><div class="grid-3 extra-grid" data-stagger><article class="card extra-card" data-reveal><span class="num">01</span><h4>费茨定律</h4><p>预约按钮高度 ≥ 44px，手机上好点</p></article><article class="card extra-card" data-reveal><span class="num">02</span><h4>希克定律</h4><p>预约方式只给三选一，版式只给三套</p></article><article class="card extra-card" data-reveal><span class="num">03</span><h4>信息气味</h4><p>服务名后面紧跟价格和时长，访客不必再问</p></article></div></div></section>
+<section id="rounds" class="section" aria-labelledby="h-rounds"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 09</span><span class="eyebrow-sep" aria-hidden="true"></span><span>DE-AI EDIT</span></p><h2 id="h-rounds">去 AI 味：5 轮修改</h2><p class="sec-sub">改文案、对事实、看截图；五轮之后，页面说的和做的对得上。</p></header><ol class="rounds" data-stagger><li class="card round-card" data-reveal>
+<div class="round-rail"><span class="round-badge">R1</span></div>
+<div class="round-body"><h3>套话和口头禅</h3><dl class="facts">
+<div><dt>发现</dt><dd>扫描页面正文：「直接」3 处、「真的」1 处。其中「生成器可以直接用」「可以直接写成 SVG 路径」「保证导出的东西真的能用」三处不带信息，最后一句还把「能被读回」说成了「保证能用」。</dd></div>
+<div><dt>改动</dt><dd>删掉两处「直接」；最后一句改成「确认导出的文件能被读回」。剩下的「直接冲突」是风险表里的实义词，保留。</dd></div>
+<div class="fact-em"><dt>结果</dt><dd><span class="result-pill">「直接」3 → 1，「真的」1 → 0（页面正文计数）</span></dd></div>
+</dl></div></li><li class="card round-card" data-reveal>
+<div class="round-rail"><span class="round-badge">R2</span></div>
+<div class="round-body"><h3>事实对账</h3><dl class="facts">
+<div><dt>发现</dt><dd>放大分析里写「vCard 的 NOTE 很长时二维码会到 30+ 版本」。查代码：app.js 和 cardkit-core.js 里 qrSvg 只接收发布网址，二维码从来不编码 vCard，这一行描述的风险不存在。</dd></div>
+<div><dt>改动</dt><dd>改成真正会先坏的地方：预览框固定 560px 高，长内容只能在框里滚动（推断）；二维码维持只放网址，并引用 t2 的数据（1504 字节已到版本 32）。</dd></div>
+<div class="fact-em"><dt>结果</dt><dd><span class="result-pill">错误描述 1 → 0 处（index.html、report.md 都已重新生成）</span></dd></div>
+</dl></div></li><li class="card round-card" data-reveal>
+<div class="round-rail"><span class="round-badge">R3</span></div>
+<div class="round-body"><h3>说的和画的对不上</h3><dl class="facts">
+<div><dt>发现</dt><dd>桌面截图里，首屏标题被挤到 504px 以下，上方大片空白：装饰用的裁切角 .crop 是普通 div，占了网格第一格。另外导出页的服务行「界面诊断599 元起」名称和价格贴在一起，间距 0px。</dd></div>
+<div><dt>改动</dt><dd>.crop 改为绝对定位、不占网格；导出页 .svc span 加 0.6em 左边距。</dd></div>
+<div class="fact-em"><dt>结果</dt><dd><span class="result-pill">标题顶部 504px → 132px；名称和价格间距 0px → 10px（trials/r3_measure.mjs 测量）</span></dd></div>
+</dl></div></li><li class="card round-card" data-reveal>
+<div class="round-rail"><span class="round-badge">R4</span></div>
+<div class="round-body"><h3>说大话检查</h3><dl class="facts">
+<div><dt>发现</dt><dd>导出页底部写「不收集访客信息」，上架标题也写了一次。页面本身确实没有统计脚本，但 GitHub Pages 等托管平台会记录访问日志，这句话页面作者保证不了。</dd></div>
+<div><dt>改动</dt><dd>导出页改成「本页不含统计脚本和第三方资源；托管平台可能记录访问日志」；上架标题改成「页面不放统计脚本」；不做清单和风险表补上托管日志的说明。</dd></div>
+<div class="fact-em"><dt>结果</dt><dd><span class="result-pill">「不收集访客信息」导出页 1 → 0、主页面 1 → 0</span></dd></div>
+</dl></div></li><li class="card round-card" data-reveal>
+<div class="round-rail"><span class="round-badge">R5</span></div>
+<div class="round-body"><h3>按买家（咨询师）的眼光读导出页</h3><dl class="facts">
+<div><dt>发现</dt><dd>示例有两项服务，但唯一的「发邮件预约」按钮主题固定是「预约：界面诊断」。访客想约第二项「交互方案」，邮件主题也会写成第一项，咨询师收到后还要再问一遍。</dd></div>
+<div><dt>改动</dt><dd>邮件模式下每项服务后面加「约这项」链接，主题带上服务名；总按钮的主题改成「预约咨询」，正文里服务一栏留「（请填写）」。t1 加 2 项检查。</dd></div>
+<div class="fact-em"><dt>结果</dt><dd><span class="result-pill">导出页邮件主题 [预约：界面诊断] → [预约：界面诊断, 预约：交互方案, 预约咨询]；t1 27 → 29 项全部通过</span></dd></div>
+</dl></div></li></ol></div></section>
+<section id="verify" class="section alt" aria-labelledby="h-verify"><div class="wrap"><header class="sec-head" data-reveal><p class="eyebrow"><span class="eyebrow-no">NO. 10</span><span class="eyebrow-sep" aria-hidden="true"></span><span>VERIFICATION</span></p><h2 id="h-verify">验证</h2><p class="sec-sub">只列能复现的检查；所有数字都能在 trials/ 的 JSON 里核对。</p></header><div class="kpi-grid" data-stagger><div class="kpi card" data-reveal><strong>29/29</strong><span>核心单测通过（含负样本 4 项）</span></div><div class="kpi card" data-reveal><strong>0</strong><span>axe critical + serious（3 套导出页 + 主页面）</span></div><div class="kpi card" data-reveal><strong>0 px</strong><span>375px 横向溢出</span></div><div class="kpi card" data-reveal><strong>10.7 KB</strong><span>单文件 HTML 体积（3 套约 10.7/10.7/10.8 KB）</span></div><div class="kpi card" data-reveal><strong>23/23</strong><span>页面生成器端到端检查（Chromium）</span></div><div class="kpi card" data-reveal><strong>1</strong><span>主页面请求来源（只请求本站）</span></div></div><div class="verify-list card" data-reveal><div class="v-row v-head" aria-hidden="true"><span>检查</span><span>结果</span><span>原始数据</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t1 核心单测（Node）</span></div><p class="v-res">29/29 通过，其中负样本 4 项</p><span class="v-src mono">trials/t1_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t2 导出页 axe（3 套版式，375px）</span></div><p class="v-res">critical + serious 合计 0；横向溢出 0/0/0 px；体积约 10.7/10.7/10.8 KB</p><span class="v-src mono">trials/t2_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t2 对照 LittleLink（375px）</span></div><p class="v-res">axe serious 17（全部是颜色对比度）；横向溢出 0 px；页面加资源约 487 KB</p><span class="v-src mono">trials/t2_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t2 二维码容量（M 纠错）</span></div><p class="v-res">6 种长度全部解码一致，最长 1504 字节为版本 32；2400 字节超出容量，库会报错</p><span class="v-src mono">trials/t2_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t2 vCard 互读（ical.js 裁判）</span></div><p class="v-res">自写版读回 FN「王;小,明」；vCards-js 版读回「王;小,明」</p><span class="v-src mono">trials/t2_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t5 页面生成器（Chromium）</span></div><p class="v-res">23/23 项通过</p><span class="v-src mono">trials/t5_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t5 axe 主页面</span></div><p class="v-res">critical 0，serious 0</p><span class="v-src mono">trials/t5_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t5 手机宽度 375px</span></div><p class="v-res">主页面横向溢出 0 px</p><span class="v-src mono">trials/t5_out.json</span></div><div class="v-row"><div class="v-name"><span class="v-ico"><svg class="ico" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span><span>t5 外部请求</span></div><p class="v-res">主页面只请求本站 1 个来源</p><span class="v-src mono">trials/t5_out.json</span></div></div><div class="codebox" data-reveal><span class="code-label">复现命令</span><code>cd trials &amp;&amp; node t1_core.js &amp;&amp; node t2_top3.mjs &amp;&amp; node t5_tool.mjs</code><button type="button" class="copy-btn" data-copy="cd trials &amp;&amp; node t1_core.js &amp;&amp; node t2_top3.mjs &amp;&amp; node t5_tool.mjs"><svg class="ico" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>复制</span></button></div><div class="card unverified" data-reveal><header><span class="tag amber">没验证的</span><h3>这些结论先别当成事实</h3></header><ul class="plain-list"><li>真实成交、咨询量：没有任何样本，所有价格是建议值</li><li>iOS / 安卓真机扫码和导入 vCard：未测，只用 jsQR 和 ical.js 验证</li><li>国内网络访问 GitHub Pages 的速度：未测</li><li>买家能否自部署：要靠 7 天验证</li></ul></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-grid">
+<div class="footer-brand"><a class="brand" href="#top" aria-label="方向 23 一页名片"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">方向 23</span><span class="brand-sub">一页名片</span></a><p class="footer-note">示例人物、案例、邮箱全部虚构。价格为建议值，判断标推断。本页不含统计脚本。</p></div>
+<div class="footer-cols">
+<div><p class="footer-h">项目</p><a href="https://github.com/wulinjun007/sidebiz-23-minimal-card-booking" target="_blank" rel="noopener">GitHub 仓库 <svg class="ico" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg></a><a href="https://wulinjun007.github.io/sidebiz-23-minimal-card-booking/">在线页面</a><a href="#verify">验证记录</a></div>
+<div><p class="footer-h">包装</p><span>Apple Keynote / appleslides.com 风格</span><span>系统字体 · 零外链资源</span><span>2026-12-17 · 上海时间</span></div>
+</div></div>
+<div class="wrap footer-bottom"><span>方向 23 · 极简个人名片 / 服务预约页模板</span><span>副业方向 23 · 凸版印刷样张</span></div></footer>
 <script src="lib/qrcode.js"></script><script src="lib/cardkit-core.js"></script><script src="app.js"></script>
 <script src="assets-data-hero.js"></script><script src="assets-data-layouts.js"></script><script src="assets-data-booking.js"></script>
 <script>for (const [k, id] of [["hero","heroImg"],["layouts","layoutsImg"],["booking","bookingImg"]]) { const el = document.getElementById(id); if (el && window.IMG && IMG[k]) el.src = IMG[k]; }</script>
-</body></html>
+<script src="site.js"></script>
+</body>
+</html>
