@@ -142,7 +142,7 @@ def hero_html():
 </div>
 <div class="hero-bento" aria-label="产品示意">
 <figure class="bento-tile phone-tile">
-<div class="phone"><div class="phone-island" aria-hidden="true"></div><iframe id="heroPreview" title="示例名片实时渲染（虚构人设 林知夏）" sandbox="allow-popups"></iframe></div>
+<div class="phone"><div class="phone-island" aria-hidden="true"></div><iframe id="heroPreview" title="示例名片实时渲染（虚构人设 林知夏）" sandbox="allow-popups" scrolling="no"></iframe></div>
 <figcaption class="tile-cap"><span class="live-dot" aria-hidden="true"></span>实时渲染 · 示例人设「林知夏」</figcaption>
 </figure>
 <div class="hero-side">
