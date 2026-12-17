@@ -1,0 +1,50 @@
+<p class="note">默认填的是虚构人设「林知夏」。改左边的表，右边实时更新。所有内容只在你这个浏览器标签里，不上传、不保存。</p>
+<div class="tool">
+<form id="kit" class="kit" autocomplete="off" onsubmit="return false">
+<fieldset><legend>版式与油墨</legend>
+<div class="seg" role="radiogroup" aria-label="版式"><label><input type="radio" name="layout" value="centered" checked> 居中名片</label><label><input type="radio" name="layout" value="split"> 左右分栏</label><label><input type="radio" name="layout" value="ledger"> 账簿清单</label></div>
+<div class="seg" role="radiogroup" aria-label="油墨颜色"><label><input type="radio" name="ink" value="olive" checked> 橄榄绿</label><label><input type="radio" name="ink" value="black"> 墨黑</label><label><input type="radio" name="ink" value="brick"> 砖红</label></div>
+</fieldset>
+<fieldset><legend>介绍</legend>
+<label for="k-name">名字</label><input id="k-name" name="name">
+<label for="k-title">头衔</label><input id="k-title" name="title">
+<label for="k-tagline">一句话结果（你帮客户解决什么）</label><textarea id="k-tagline" name="tagline" rows="2"></textarea>
+<label for="k-city">城市或「线上」（不要写详细地址）</label><input id="k-city" name="city">
+</fieldset>
+<fieldset><legend>服务与报价（最多 3 项）</legend><div id="k-svcs"></div></fieldset>
+<fieldset><legend>案例（最多 2 条，一句话结果）</legend><div id="k-cases"></div></fieldset>
+<fieldset><legend>预约</legend>
+<div class="seg" role="radiogroup" aria-label="预约方式"><label><input type="radio" name="bmode" value="mailto" checked> 邮件预约</label><label><input type="radio" name="bmode" value="link"> 外部预约链接</label><label><input type="radio" name="bmode" value="form"> 表单示例</label></div>
+<label for="k-bemail">接收预约的邮箱</label><input id="k-bemail" name="bemail" type="email">
+<label for="k-burl">外部预约链接（你自己的预约页，https:// 开头）</label><input id="k-burl" name="burl" type="url">
+<label for="k-slots">常用时段，用顿号或逗号分开（上海时间）</label><input id="k-slots" name="slots">
+<label for="k-bnote">预约说明</label><input id="k-bnote" name="bnote">
+</fieldset>
+<fieldset><legend>联系方式（电话、微信默认不公开）</legend>
+<label for="k-email">邮箱</label><input id="k-email" name="email" type="email">
+<label for="k-site">网站</label><input id="k-site" name="site" type="url">
+<label for="k-phone">电话</label><input id="k-phone" name="phone" inputmode="tel">
+<label class="chk"><input type="checkbox" id="k-showphone" name="showPhone"> 在页面公开电话</label>
+<label for="k-wechat">微信号</label><input id="k-wechat" name="wechat">
+<label class="chk"><input type="checkbox" id="k-showwechat" name="showWechat"> 在页面公开微信号</label>
+</fieldset>
+<fieldset><legend>二维码与发布</legend>
+<label for="k-pageurl">发布后的网址（二维码里放这个）</label><input id="k-pageurl" name="pageUrl" type="url">
+<label class="chk"><input type="checkbox" id="k-noindex" name="noindex" checked> 不让搜索引擎收录（noindex）</label>
+<label class="chk"><input type="checkbox" id="k-sample" name="isSample" checked> 页面底部标「示例数据」</label>
+</fieldset>
+</form>
+<div class="out">
+<div class="checks" aria-live="polite"><h3>检查</h3><ul id="k-lint"></ul></div>
+<div class="frame"><iframe id="k-preview" title="名片页实时预览" sandbox="allow-popups allow-downloads"></iframe></div>
+<div class="btns">
+<button type="button" id="k-dl-html">下载 HTML</button>
+<button type="button" id="k-dl-vcf">下载 vCard</button>
+<button type="button" id="k-dl-qr">下载二维码 SVG</button>
+<button type="button" id="k-copy-mail">复制邮件预约链接</button>
+<button type="button" id="k-reset" class="ghost">恢复示例</button>
+</div>
+<p id="k-status" class="status" role="status"></p>
+<div class="qrbox"><div id="k-qr"></div><p class="meta">二维码内容：<span id="k-qrtext"></span></p></div>
+</div>
+</div>

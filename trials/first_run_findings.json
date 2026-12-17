@@ -1,0 +1,17 @@
+[
+ {
+  "where": "t2 vCard 互读",
+  "issue": "ical.js 读回自写 FN 为 王\\;小,明",
+  "fix": "单值字段不转义分号，只在 N 中转义"
+ },
+ {
+  "where": "t2 axe 导出页",
+  "issue": "footer 对比度 4.32 < 4.5（serious）",
+  "fix": "颜色 #6d6a5e → #4f4c42"
+ },
+ {
+  "where": "t5 axe 主页面",
+  "issue": "link-name serious 1：下载用的临时空链接",
+  "fix": "不再把 <a> 挂进 DOM"
+ }
+]

@@ -1,0 +1,319 @@
+{
+ "readAt": "2026-12-17（上海时间），GitHub API",
+ "repos": [
+  {
+   "repo": "sethcottle/littlelink",
+   "license": "MIT",
+   "sha": "3c9162c",
+   "committedUTC": "2026-07-29T04:31:15Z",
+   "stars": 3166,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 36,
+    "collab": 27,
+    "trace": 14,
+    "maint": 9
+   }
+  },
+  {
+   "repo": "kazuhikoarase/qrcode-generator",
+   "license": "MIT",
+   "sha": "83b7e8f",
+   "committedUTC": "2025-08-07T14:10:49Z",
+   "stars": 2399,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 33,
+    "collab": 28,
+    "trace": 16,
+    "maint": 7
+   }
+  },
+  {
+   "repo": "enesser/vCards-js",
+   "license": "MIT",
+   "sha": "76cfc3e",
+   "committedUTC": "2026-06-21T21:56:05Z",
+   "stars": 440,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 32,
+    "collab": 25,
+    "trace": 15,
+    "maint": 8
+   }
+  },
+  {
+   "repo": "kewisch/ical.js",
+   "license": "MPL-2.0",
+   "sha": "e6b2e61",
+   "committedUTC": "2026-11-06T09:22:10Z",
+   "stars": 1189,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 27,
+    "collab": 24,
+    "trace": 17,
+    "maint": 9
+   }
+  },
+  {
+   "repo": "cozmo/jsQR",
+   "license": "Apache-2.0",
+   "sha": "8e6a036",
+   "committedUTC": "2021-08-24T21:42:48Z",
+   "stars": 4055,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 25,
+    "collab": 25,
+    "trace": 17,
+    "maint": 5
+   }
+  },
+  {
+   "repo": "timothystewart6/littlelink-server",
+   "license": "MIT",
+   "sha": "b4b4c4e",
+   "committedUTC": "2026-12-13T23:37:40Z",
+   "stars": 1161,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 31,
+    "collab": 20,
+    "trace": 12,
+    "maint": 9
+   }
+  },
+  {
+   "repo": "nayuki/QR-Code-generator",
+   "license": "MIT（README 内文；API 未识别）",
+   "sha": "9a217d4",
+   "committedUTC": "2026-11-03T00:09:09Z",
+   "stars": 6866,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 28,
+    "collab": 24,
+    "trace": 12,
+    "maint": 7
+   }
+  },
+  {
+   "repo": "dequelabs/axe-core",
+   "license": "MPL-2.0",
+   "sha": "2c38c3e",
+   "committedUTC": "2026-12-15T14:45:27Z",
+   "stars": 8031,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 18,
+    "collab": 25,
+    "trace": 19,
+    "maint": 10
+   }
+  },
+  {
+   "repo": "microsoft/playwright",
+   "license": "Apache-2.0",
+   "sha": "d4b2d94",
+   "committedUTC": "2026-12-17T01:43:57Z",
+   "stars": 102689,
+   "tag": "实测通过",
+   "scores": {
+    "biz": 15,
+    "collab": 25,
+    "trace": 20,
+    "maint": 10
+   }
+  },
+  {
+   "repo": "soldair/node-qrcode",
+   "license": "MIT",
+   "sha": "3848ed2",
+   "committedUTC": "2024-08-05T21:51:15Z",
+   "stars": 8197,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 27,
+    "collab": 22,
+    "trace": 12,
+    "maint": 5
+   }
+  },
+  {
+   "repo": "LinkStackOrg/LinkStack",
+   "license": "AGPL-3.0",
+   "sha": "35d8205",
+   "committedUTC": "2026-10-22T07:10:48Z",
+   "stars": 3991,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 30,
+    "collab": 15,
+    "trace": 12,
+    "maint": 7
+   }
+  },
+  {
+   "repo": "calcom/cal.com（API 返回 calcom/cal.diy）",
+   "license": "MIT（API 读数）",
+   "sha": "ae027bb",
+   "committedUTC": "2026-11-13T19:35:06Z",
+   "stars": 50909,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 30,
+    "collab": 12,
+    "trace": 12,
+    "maint": 9
+   }
+  },
+  {
+   "repo": "lukevella/rallly",
+   "license": "AGPL-3.0",
+   "sha": "9ed3730",
+   "committedUTC": "2026-12-16T19:56:54Z",
+   "stars": 5409,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 26,
+    "collab": 12,
+    "trace": 12,
+    "maint": 8
+   }
+  },
+  {
+   "repo": "schedule-x/schedule-x",
+   "license": "MIT",
+   "sha": "e21b2c2",
+   "committedUTC": "2026-11-25T08:38:21Z",
+   "stars": 2623,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 20,
+    "collab": 20,
+    "trace": 10,
+    "maint": 9
+   }
+  },
+  {
+   "repo": "alextselegidis/easyappointments",
+   "license": "GPL-3.0",
+   "sha": "b81e68d",
+   "committedUTC": "2026-11-13T20:37:50Z",
+   "stars": 4548,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 28,
+    "collab": 10,
+    "trace": 12,
+    "maint": 7
+   }
+  },
+  {
+   "repo": "gurusabarish/hugo-profile",
+   "license": "MIT",
+   "sha": "5fc40a9",
+   "committedUTC": "2026-10-11T16:07:10Z",
+   "stars": 1093,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 24,
+    "collab": 18,
+    "trace": 8,
+    "maint": 8
+   }
+  },
+  {
+   "repo": "fullcalendar/fullcalendar",
+   "license": "MIT",
+   "sha": "4c1aa07",
+   "committedUTC": "2026-11-12T18:55:39Z",
+   "stars": 20840,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 18,
+    "collab": 20,
+    "trace": 10,
+    "maint": 9
+   }
+  },
+  {
+   "repo": "RyanFitzgerald/devportfolio",
+   "license": "MIT",
+   "sha": "852d650",
+   "committedUTC": "2025-07-26T19:15:41Z",
+   "stars": 5009,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 22,
+    "collab": 18,
+    "trace": 8,
+    "maint": 7
+   }
+  },
+  {
+   "repo": "jeroendesloovere/vcard",
+   "license": "MIT",
+   "sha": "d6533a1",
+   "committedUTC": "2026-03-30T09:38:53Z",
+   "stars": 518,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 20,
+    "collab": 14,
+    "trace": 10,
+    "maint": 8
+   }
+  },
+  {
+   "repo": "simple-icons/simple-icons",
+   "license": "CC0-1.0",
+   "sha": "e435c5f",
+   "committedUTC": "2026-12-14T11:48:46Z",
+   "stars": 26369,
+   "tag": "源码或文档可见",
+   "scores": {
+    "biz": 15,
+    "collab": 20,
+    "trace": 6,
+    "maint": 9
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "repo": "EddieHubCommunity/BioDrop",
+   "reason": "仓库已归档，最新提交 2024-07-01"
+  },
+  {
+   "repo": "picocss/pico",
+   "reason": "API 显示已归档"
+  },
+  {
+   "repo": "davidshimjs/qrcodejs",
+   "reason": "最新提交在 2015 年"
+  },
+  {
+   "repo": "LinkStackOrg/linkstack-docker",
+   "reason": "和 LinkStack 重复"
+  },
+  {
+   "repo": "nextcloud/calendar",
+   "reason": "依赖 Nextcloud"
+  },
+  {
+   "repo": "ixartz/Astro-boilerplate",
+   "reason": "API 未识别许可证，未逐文件核对"
+  },
+  {
+   "repo": "zpao/qrcode.react",
+   "reason": "React 组件；API 许可读数为 NOASSERTION"
+  },
+  {
+   "repo": "zackha/linkfree、adamghill/littlelink-server",
+   "reason": "连接器无法读取，未核验，不纳入"
+  }
+ ]
+}

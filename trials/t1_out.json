@@ -1,0 +1,157 @@
+{
+ "at": "2026-12-17T02:28:14.973Z",
+ "pass": 29,
+ "total": 29,
+ "negatives": 4,
+ "results": [
+  {
+   "name": "vCard 用 CRLF 换行",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "vCard 默认不含电话",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "vCard 转义：FN 只转义逗号和反斜杠",
+   "pass": true,
+   "info": "FN:王;小\\,明\\\\"
+  },
+  {
+   "name": "vCard 转义：复合字段 N 转义分号",
+   "pass": true,
+   "info": "N:王\\;小\\,明\\\\;;;;"
+  },
+  {
+   "name": "vCard 转义换行",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "勾选公开电话才写 TEL",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "未勾选公开微信，不写入微信",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "每行不超过 75 字节（UTF-8）",
+   "pass": true,
+   "info": 74
+  },
+  {
+   "name": "折行后拼回原文",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "名字里的 <script> 被转义",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "javascript: 链接被丢弃",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "三套版式输出不同",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "导出页不引用任何外部资源",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "示例数据有「示例」标记",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "noindex 默认开启",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "邮件预约正文带上时段",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "每项服务有自己的预约邮件主题",
+   "pass": true,
+   "info": [
+    "预约：界面诊断",
+    "预约：交互方案",
+    "预约咨询"
+   ]
+  },
+  {
+   "name": "非邮件模式不出「约这项」",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "表单示例不提交数据",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "正文手机号被提示（负样本）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "详细地址被提示（负样本）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "「线上」不误报地址",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "坏邮箱报错（负样本）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "http 预约链接报错（负样本）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "示例内容未替换会提示",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "干净数据不报错不提示示例",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "二维码解码一致：https://example.com/zhix",
+   "pass": true,
+   "info": "https://example.com/zhixia"
+  },
+  {
+   "name": "二维码解码一致：https://example.com/林知夏?",
+   "pass": true,
+   "info": "https://example.com/林知夏?ref=名片"
+  },
+  {
+   "name": "二维码解码一致：BEGIN:VCARD⏎VERSION:3.0",
+   "pass": true,
+   "info": "BEGIN:VCARD\r\nVERSION:3.0\r\nN:林知"
+  }
+ ]
+}

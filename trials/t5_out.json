@@ -1,0 +1,149 @@
+{
+ "at": "2026-12-17T02:29:11.356Z",
+ "summary": {
+  "checks": 23,
+  "passed": 23,
+  "axe": {
+   "critical": 0,
+   "serious": 0,
+   "moderate": 0,
+   "minor": 0
+  },
+  "overflow375": 0,
+  "origins": 1,
+  "originList": [
+   "http://127.0.0.1:8824"
+  ],
+  "base": "http://127.0.0.1:8824/index.html"
+ },
+ "checks": [
+  {
+   "name": "页面无脚本错误",
+   "pass": true,
+   "info": [
+    "Blocked script execution in 'about:srcdoc' because the document's frame is sandboxed and the 'allow-scripts' permission is not set."
+   ]
+  },
+  {
+   "name": "预览默认是示例人设",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "三张 AI 图已加载",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "改名字后预览更新",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "三套版式切换后输出不同",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "左右分栏用两栏网格",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "换油墨颜色",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "正文手机号被提示（负样本）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "填电话但不勾选：页面不出现",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "勾选公开后出现并提示",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "http 预约链接报错（负样本）",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "https 预约链接生成按钮",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "表单示例：按钮禁用、不提交",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "下载的 HTML 是单文件、无脚本",
+   "pass": true,
+   "info": "周一鸣.html"
+  },
+  {
+   "name": "下载的 vCard 能被 ical.js 读回",
+   "pass": true,
+   "info": "周一鸣"
+  },
+  {
+   "name": "下载的二维码解码等于网址",
+   "pass": true,
+   "info": "https://example.com/zhixia"
+  },
+  {
+   "name": "页面二维码随网址更新（含中文）",
+   "pass": true,
+   "info": "https://example.com/周一鸣"
+  },
+  {
+   "name": "网址为空时不出二维码",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "恢复示例",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "name": "预览里的导出页 axe 无 critical / serious",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "axe 主页面无 critical / serious；反向对照会报",
+   "pass": true,
+   "info": {
+    "c": {
+     "critical": 0,
+     "serious": 0,
+     "moderate": 0,
+     "minor": 0
+    },
+    "ids": []
+   }
+  },
+  {
+   "name": "375px 无横向溢出",
+   "pass": true,
+   "info": {
+    "ov": 0,
+    "wide": []
+   }
+  },
+  {
+   "name": "第一次 Tab 落在「跳到生成器」",
+   "pass": true,
+   "info": "skip"
+  }
+ ]
+}

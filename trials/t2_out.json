@@ -1,0 +1,167 @@
+{
+ "at": "2026-12-17T02:28:15.341Z",
+ "versions": {
+  "qrcode-generator": "2.0.4",
+  "vcards-js": "2.11.1",
+  "ical.js": "2.2.1",
+  "jsqr": "1.4.0",
+  "littlelink": "3c9162c"
+ },
+ "tests": {
+  "littlelink": {
+   "w375": {
+    "axe": {
+     "c": {
+      "critical": 0,
+      "serious": 17,
+      "moderate": 0,
+      "minor": 0
+     },
+     "ids": [
+      "color-contrast:serious:17"
+     ]
+    },
+    "overflowPx": 0,
+    "origins": [
+     "http://127.0.0.1:8823"
+    ],
+    "approxBytes": 498473
+   },
+   "w1280": {
+    "axe": {
+     "c": {
+      "critical": 0,
+      "serious": 17,
+      "moderate": 0,
+      "minor": 0
+     },
+     "ids": [
+      "color-contrast:serious:17"
+     ]
+    },
+    "overflowPx": 0,
+    "origins": [
+     "http://127.0.0.1:8823"
+    ],
+    "approxBytes": 498473
+   }
+  },
+  "ours": {
+   "centered": {
+    "axe": {
+     "c": {
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0
+     },
+     "ids": []
+    },
+    "overflowPx": 0,
+    "origins": [
+     "http://127.0.0.1:8823"
+    ],
+    "approxBytes": 10922
+   },
+   "split": {
+    "axe": {
+     "c": {
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0
+     },
+     "ids": []
+    },
+    "overflowPx": 0,
+    "origins": [
+     "http://127.0.0.1:8823"
+    ],
+    "approxBytes": 10950
+   },
+   "ledger": {
+    "axe": {
+     "c": {
+      "critical": 0,
+      "serious": 0,
+      "moderate": 0,
+      "minor": 0
+     },
+     "ids": []
+    },
+    "overflowPx": 0,
+    "origins": [
+     "http://127.0.0.1:8823"
+    ],
+    "approxBytes": 11046
+   }
+  },
+  "qr": [
+   {
+    "chars": 40,
+    "bytes": 44,
+    "version": 4,
+    "modules": 33,
+    "decoded": true
+   },
+   {
+    "chars": 120,
+    "bytes": 124,
+    "version": 8,
+    "modules": 49,
+    "decoded": true
+   },
+   {
+    "chars": 300,
+    "bytes": 304,
+    "version": 13,
+    "modules": 69,
+    "decoded": true
+   },
+   {
+    "chars": 600,
+    "bytes": 604,
+    "version": 19,
+    "modules": 93,
+    "decoded": true
+   },
+   {
+    "chars": 1000,
+    "bytes": 1004,
+    "version": 26,
+    "modules": 121,
+    "decoded": true
+   },
+   {
+    "chars": 1500,
+    "bytes": 1504,
+    "version": 32,
+    "modules": 145,
+    "decoded": true
+   }
+  ],
+  "qrOverflow": "throws: code length overflow. (19220>18672)",
+  "vcard": {
+   "theirs": {
+    "ok": true,
+    "fn": "王;小,明",
+    "email": "hello@example.com",
+    "title": "独立交互设计顾问",
+    "note": "第一行\n第二行",
+    "version": "3.0"
+   },
+   "ours": {
+    "ok": true,
+    "fn": "王;小,明",
+    "email": "hello@example.com",
+    "title": "独立交互设计顾问",
+    "note": "第一行\n第二行",
+    "version": "3.0"
+   },
+   "theirsLines": 11,
+   "theirsMaxBytes": 42,
+   "theirsCRLF": true,
+   "theirsRaw": "BEGIN:VCARD\r\nVERSION:3.0\r\nFN:王;小\\,明\r\nN:;王\\;小\\,明;;;\r\nEMAIL;TYPE=HOME,INTERNET:hello@example.com\r\nTITLE:独立交互设计顾问\r\nURL:https://example.com\r\nNOTE:第一行\\n第二行\r\nREV:2026-12-17T02:28:17.744Z\r\nEND:VCARD\r\n"
+  }
+ }
+}
